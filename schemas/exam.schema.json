@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bharatexamhub.org/schemas/exam.schema.json",
+  "title": "BharatExamHub Exam Record",
+  "description": "Strict schema for a single Indian competitive or entrance exam record consumed by BharatExamHub and validated by the semi-weekly GitHub Actions sync pipeline.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "conducting_body",
+    "category",
+    "exam_level",
+    "official_portal_url",
+    "official_notification_pdf_url",
+    "syllabus_pdf_url",
+    "important_dates",
+    "eligibility",
+    "historical_cutoffs",
+    "verification"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "minLength": 2,
+      "maxLength": 64
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 140
+    },
+    "short_name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 32
+    },
+    "conducting_body": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 140
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Civil Services",
+        "SSC & Railways",
+        "Banking & Insurance",
+        "Regulatory Bodies",
+        "State PSC",
+        "Defence & Police",
+        "Engineering & Science",
+        "Medical",
+        "Management & Law",
+        "Higher Education",
+        "Teaching & Research"
+      ]
+    },
+    "exam_level": {
+      "type": "string",
+      "enum": ["National", "State"]
+    },
+    "cycle_year": {
+      "type": "string",
+      "pattern": "^20[2-3][0-9](-[0-9]{2})?$"
+    },
+    "vacancies_approx": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "exam_mode": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "highlights": {
+      "type": "string",
+      "maxLength": 280
+    },
+    "status_note": {
+      "type": ["string", "null"],
+      "maxLength": 260
+    },
+    "official_portal_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "official_notification_pdf_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "syllabus_pdf_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "important_dates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "notification_date",
+        "apply_start",
+        "apply_end",
+        "admit_card_date",
+        "prelims_date",
+        "mains_date",
+        "interview_date",
+        "age_cutoff_reference_date"
+      ],
+      "properties": {
+        "notification_date": { "$ref": "#/$defs/nullableIsoDate" },
+        "apply_start": { "$ref": "#/$defs/nullableIsoDate" },
+        "apply_end": { "$ref": "#/$defs/nullableIsoDate" },
+        "admit_card_date": { "$ref": "#/$defs/nullableIsoDate" },
+        "prelims_date": { "$ref": "#/$defs/nullableIsoDate" },
+        "exam_end_date": { "$ref": "#/$defs/nullableIsoDate" },
+        "mains_date": { "$ref": "#/$defs/nullableIsoDate" },
+        "interview_date": { "$ref": "#/$defs/nullableIsoDate" },
+        "age_cutoff_reference_date": { "$ref": "#/$defs/nullableIsoDate" }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_age",
+        "max_age_ur",
+        "age_relaxations",
+        "allowed_degrees",
+        "specific_stream_required",
+        "min_percentage_ur",
+        "min_percentage_reserved",
+        "final_year_eligible",
+        "domicile_required"
+      ],
+      "properties": {
+        "min_age": {
+          "type": ["integer", "null"],
+          "minimum": 14,
+          "maximum": 60
+        },
+        "max_age_ur": {
+          "type": ["integer", "null"],
+          "minimum": 16,
+          "maximum": 70
+        },
+        "age_relaxations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["obc", "sc_st", "pwbd", "ex_servicemen"],
+          "properties": {
+            "obc": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "sc_st": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "pwbd": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "ex_servicemen": { "type": "integer", "minimum": 0, "maximum": 20 }
+          }
+        },
+        "allowed_degrees": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "10th / Matriculation",
+              "10+2 / Class 12",
+              "Diploma (3-Year Engineering)",
+              "Graduate (Any Discipline)",
+              "B.Tech / B.E.",
+              "B.Sc / Integrated M.Sc",
+              "B.Com / BBA / Finance",
+              "LL.B / Integrated Law",
+              "MBBS / BDS / Allied Medical",
+              "Postgraduate (Master's)",
+              "CA / CS / CMA"
+            ]
+          }
+        },
+        "specific_stream_required": {
+          "type": ["string", "null"]
+        },
+        "accepted_streams": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": [
+              "Engineering",
+              "Science",
+              "Commerce",
+              "Arts",
+              "Medical",
+              "Law"
+            ]
+          }
+        },
+        "min_percentage_ur": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "min_percentage_reserved": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "final_year_eligible": {
+          "type": "boolean"
+        },
+        "domicile_required": {
+          "type": ["string", "null"]
+        },
+        "stream_conditional_note": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "historical_cutoffs": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "year",
+          "stage",
+          "total_marks",
+          "category_cutoffs",
+          "cutoff_source_url"
+        ],
+        "properties": {
+          "year": {
+            "type": "integer",
+            "minimum": 2018,
+            "maximum": 2035
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 100
+          },
+          "total_marks": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "score_unit": {
+            "type": "string",
+            "enum": ["marks", "percentile"],
+            "default": "marks"
+          },
+          "category_cutoffs": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["UR", "OBC", "EWS", "SC", "ST", "PwBD"],
+            "properties": {
+              "UR": { "$ref": "#/$defs/nullableScore" },
+              "OBC": { "$ref": "#/$defs/nullableScore" },
+              "EWS": { "$ref": "#/$defs/nullableScore" },
+              "SC": { "$ref": "#/$defs/nullableScore" },
+              "ST": { "$ref": "#/$defs/nullableScore" },
+              "PwBD": { "$ref": "#/$defs/nullableScore" }
+            }
+          },
+          "cutoff_source_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "last_checked_iso", "source_pdf_hash"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "Verified Official",
+            "Tentative Calendar",
+            "Triangulated Coaching Sources",
+            "Notification Awaited"
+          ]
+        },
+        "last_checked_iso": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "source_pdf_hash": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sources_checked": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "url"],
+            "properties": {
+              "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+              "url": { "type": "string", "format": "uri", "pattern": "^https?://" }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "nullableIsoDate": {
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nullableScore": {
+      "type": ["number", "null"],
+      "minimum": 0
+    }
+  }
+}

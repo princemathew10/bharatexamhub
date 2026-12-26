@@ -1,0 +1,89 @@
+name: Semi-Weekly Exam Sync & PR Staging
+
+on:
+  schedule:
+    # Every Monday and Thursday at 02:00 UTC (07:30 IST)
+    - cron: "0 2 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "Comma-separated source keys (blank = all: upsc,ssc,ibps,nta_jee,nta_cuet,gpsc)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Run offline regex + schema validation self-test only"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-and-open-pr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install Python scraper dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt
+
+      - name: Install Playwright Chromium for JS-rendered govt portals (NTA / SSC)
+        run: playwright install chromium --with-deps
+
+      - name: Run resilient exam sync pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="--dry-run"
+          elif [ -n "${{ inputs.sources }}" ]; then
+            ARGS="--sources ${{ inputs.sources }}"
+          fi
+          python scripts/sync_exams.py $ARGS
+
+      - name: Validate schema of live & staged records
+        run: python scripts/validate_data.py
+
+      - name: Stage updates via Pull Request (Zero Bad Data on Live Site)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: bot/semi-weekly-exam-sync
+          base: main
+          delete-branch: true
+          commit-message: "chore(data): stage semi-weekly exam notification sync"
+          title: "Semi-Weekly Exam Sync: Review Pending Official Updates"
+          labels: |
+            data-sync
+            automated-pr
+          body: |
+            ## Automated Semi-Weekly Exam Sync
+
+            This PR was opened by `.github/workflows/semi-weekly-sync.yml` after checking official Indian exam notice boards (UPSC, SSC, IBPS, NTA, NABARD, MPPSC) with multi-source coaching triangulation fallback when govt portals are unreadable or scanned.
+
+            - **Staged payload:** `public/data/pending_updates.json`
+            - **Validation:** Every proposed record passed `schemas/exam.schema.json` (Draft 2020-12) via `scripts/validate_data.py`.
+
+            ### How to publish verified updates to the live site
+            1. Inspect the exact diff in `public/data/pending_updates.json` and open the referenced official notification PDFs.
+            2. To apply approved updates into `public/data/exams.json`:
+               ```bash
+               python scripts/sync_exams.py --apply-staged
+               python scripts/validate_data.py
+               ```
+               Commit the updated `public/data/exams.json` and merge this PR.
+            3. Merging to `main` automatically triggers `.github/workflows/deploy.yml` and updates the live GitHub Pages site.

@@ -1,0 +1,9 @@
+{
+  "last_run_iso": null,
+  "pipeline_status": "idle",
+  "gemini_enabled": false,
+  "sources_checked": [],
+  "detected_updates": [],
+  "validation_errors": [],
+  "notes": "No staged scraper updates pending review. GitHub Actions runs scripts/sync_exams.py every Monday and Thursday at 02:00 UTC."
+}

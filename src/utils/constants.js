@@ -1,0 +1,171 @@
+export const EXAM_CATEGORIES = [
+  'Civil Services',
+  'SSC & Railways',
+  'Banking & Insurance',
+  'Regulatory Bodies',
+  'State PSC',
+  'Defence & Police',
+  'Engineering & Science',
+  'Medical',
+  'Management & Law',
+  'Higher Education',
+  'Teaching & Research',
+]
+
+export const CATEGORY_STYLES = {
+  'Civil Services': {
+    bg: 'bg-[#1B3B6F]/10',
+    text: 'text-[#1B3B6F]',
+    border: 'border-[#1B3B6F]/20',
+    dot: 'bg-[#1B3B6F]',
+    hex: '#1B3B6F',
+  },
+  'SSC & Railways': {
+    bg: 'bg-[#7C4A1D]/10',
+    text: 'text-[#7C4A1D]',
+    border: 'border-[#7C4A1D]/20',
+    dot: 'bg-[#7C4A1D]',
+    hex: '#7C4A1D',
+  },
+  'Banking & Insurance': {
+    bg: 'bg-[#0F766E]/10',
+    text: 'text-[#0F766E]',
+    border: 'border-[#0F766E]/20',
+    dot: 'bg-[#0F766E]',
+    hex: '#0F766E',
+  },
+  'Regulatory Bodies': {
+    bg: 'bg-[#047857]/10',
+    text: 'text-[#047857]',
+    border: 'border-[#047857]/20',
+    dot: 'bg-[#047857]',
+    hex: '#047857',
+  },
+  'State PSC': {
+    bg: 'bg-[#B45309]/10',
+    text: 'text-[#92400E]',
+    border: 'border-[#B45309]/25',
+    dot: 'bg-[#B45309]',
+    hex: '#B45309',
+  },
+  'Defence & Police': {
+    bg: 'bg-[#3F6212]/10',
+    text: 'text-[#365314]',
+    border: 'border-[#3F6212]/25',
+    dot: 'bg-[#3F6212]',
+    hex: '#3F6212',
+  },
+  'Engineering & Science': {
+    bg: 'bg-[#2563EB]/10',
+    text: 'text-[#1D4ED8]',
+    border: 'border-[#2563EB]/20',
+    dot: 'bg-[#2563EB]',
+    hex: '#2563EB',
+  },
+  Medical: {
+    bg: 'bg-[#BE123C]/10',
+    text: 'text-[#9F1239]',
+    border: 'border-[#BE123C]/20',
+    dot: 'bg-[#BE123C]',
+    hex: '#BE123C',
+  },
+  'Management & Law': {
+    bg: 'bg-[#9A3412]/10',
+    text: 'text-[#9A3412]',
+    border: 'border-[#9A3412]/20',
+    dot: 'bg-[#9A3412]',
+    hex: '#9A3412',
+  },
+  'Higher Education': {
+    bg: 'bg-[#475569]/10',
+    text: 'text-[#334155]',
+    border: 'border-[#475569]/20',
+    dot: 'bg-[#475569]',
+    hex: '#475569',
+  },
+  'Teaching & Research': {
+    bg: 'bg-[#0369A1]/10',
+    text: 'text-[#075985]',
+    border: 'border-[#0369A1]/20',
+    dot: 'bg-[#0369A1]',
+    hex: '#0369A1',
+  },
+}
+
+export const INDIAN_STATES_UTS = [
+  'Andhra Pradesh',
+  'Arunachal Pradesh',
+  'Assam',
+  'Bihar',
+  'Chhattisgarh',
+  'Goa',
+  'Gujarat',
+  'Haryana',
+  'Himachal Pradesh',
+  'Jharkhand',
+  'Karnataka',
+  'Kerala',
+  'Madhya Pradesh',
+  'Maharashtra',
+  'Manipur',
+  'Meghalaya',
+  'Mizoram',
+  'Nagaland',
+  'Odisha',
+  'Punjab',
+  'Rajasthan',
+  'Sikkim',
+  'Tamil Nadu',
+  'Telangana',
+  'Tripura',
+  'Uttar Pradesh',
+  'Uttarakhand',
+  'West Bengal',
+  'Andaman & Nicobar Islands',
+  'Chandigarh',
+  'Dadra & Nagar Haveli and Daman & Diu',
+  'Delhi (NCT)',
+  'Jammu & Kashmir',
+  'Ladakh',
+  'Lakshadweep',
+  'Puducherry',
+]
+
+export const QUALIFICATION_OPTIONS = [
+  'Class 10 / Matriculation',
+  'Class 12 / 10+2',
+  '3-Year Engineering Diploma',
+  "Bachelor's Degree (Graduation)",
+  "Master's Degree (Postgraduation)",
+  'CA / CS / CMA (Professional)',
+]
+
+export const STREAM_OPTIONS = [
+  'Engineering',
+  'Science',
+  'Commerce',
+  'Arts',
+  'Medical',
+  'Law',
+]
+
+export const CATEGORY_OPTIONS = ['UR', 'OBC', 'EWS', 'SC', 'ST']
+
+export const STATUS_FILTER_OPTIONS = [
+  { value: 'all', label: 'All Statuses' },
+  { value: 'open_now', label: 'Open Now' },
+  { value: 'closing_soon', label: 'Closing Soon (< 7d)' },
+  { value: 'admit_card_out', label: 'Admit Card / Ongoing' },
+  { value: 'upcoming', label: 'Upcoming' },
+  { value: 'completed', label: 'Awaiting Next Cycle' },
+]
+
+export const DATE_EVENT_META = {
+  apply_start: { label: 'Application Opens', short: 'Apply Start', color: '#0F766E' },
+  apply_end: { label: 'Application Deadline', short: 'Deadline', color: '#C2410C' },
+  admit_card_date: { label: 'Admit Card Release', short: 'Admit Card', color: '#1B3B6F' },
+  prelims_date: { label: 'Prelims / Main Exam', short: 'Exam Date', color: '#141C2B' },
+  exam_end_date: { label: 'Exam Window Ends', short: 'Exam Ends', color: '#475569' },
+  mains_date: { label: 'Mains / Phase-II', short: 'Mains', color: '#7C4A1D' },
+  interview_date: { label: 'Interview / Counselling', short: 'Interview', color: '#047857' },
+}
