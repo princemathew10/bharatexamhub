@@ -1,6 +1,6 @@
 # BharatExamHub — Unified Indian Exam & Cutoff Tracker
 
-**Live Public Dashboard:** `https://princemathew10.github.io/bharatexamhub/`
+[**Live Public Dashboard:**](https://princemathew10.github.io/bharatexamhub/)
 
 **BharatExamHub** is a fast, mobile-first, publicly accessible static web application built with **React, Vite, Tailwind CSS v4, and Lucide Icons** tracking **75 major Indian government, regulatory, state PSC (21 States/UTs), defence, railway, banking, insurance, entrance, and teaching exams** — audited against official portals and triangulated coaching calendars as of **26 December 2026**, with semi-weekly PR-gated updates via **GitHub Actions**.
 
