@@ -1,15 +1,24 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
-import { AlertCircle, GitBranch, RefreshCw, ShieldCheck } from 'lucide-react'
+import { AlertCircle, GitBranch, RefreshCw, ShieldCheck, Undo2, X } from 'lucide-react'
 import Navbar from './components/Navbar.jsx'
 import CutoffDrawer from './components/CutoffDrawer.jsx'
 import TimelinePage from './pages/TimelinePage.jsx'
-import CalendarPage from './pages/CalendarPage.jsx'
+import MyTrackerPage from './pages/MyTrackerPage.jsx'
 import EligibilityPage from './pages/EligibilityPage.jsx'
+import {
+  TRACKER_STORAGE_KEY,
+  addExamToTracker,
+  getUrgentTrackerAlerts,
+  loadTrackedExams,
+  removeExamFromTracker,
+  saveTrackedExams,
+  updateTrackerEntry,
+} from './utils/trackerStorage.js'
 
 const ROUTE_TITLES = {
-  '/': 'BharatExamHub — Unified Indian Exam & Cutoff Tracker',
-  '/calendar': 'Exam Calendar & .ics Export — BharatExamHub',
+  '/': 'Explore Exams — BharatExamHub',
+  '/tracker': 'My Exam Tracker — BharatExamHub',
   '/eligibility': 'Smart Eligibility Finder — BharatExamHub',
 }
 
@@ -19,6 +28,9 @@ export default function App() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
   const [selectedExam, setSelectedExam] = useState(null)
+  const [trackedMap, setTrackedMap] = useState(() => loadTrackedExams())
+  const [undoToast, setUndoToast] = useState(null) // { examId, name, entry }
+  const toastTimerRef = useRef(null)
 
   const loadExams = useCallback(async () => {
     setLoading(true)
@@ -51,9 +63,87 @@ export default function App() {
     document.title = ROUTE_TITLES[location.pathname] || ROUTE_TITLES['/']
   }, [location.pathname])
 
+  // Persist tracker state in localStorage whenever it changes
+  useEffect(() => {
+    saveTrackedExams(trackedMap)
+  }, [trackedMap])
+
+  // Sync tracker across browser tabs
+  useEffect(() => {
+    const onStorage = (e) => {
+      if (e.key === TRACKER_STORAGE_KEY) {
+        setTrackedMap(loadTrackedExams())
+      }
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current)
+    }
+  }, [])
+
+  const handleToggleTrack = useCallback(
+    (examId) => {
+      setTrackedMap((prev) => {
+        if (prev[examId]) {
+          const removedEntry = prev[examId]
+          const examObj = dataset.exams.find((e) => e.id === examId)
+          if (toastTimerRef.current) clearTimeout(toastTimerRef.current)
+          setUndoToast({
+            examId,
+            name: examObj?.short_name || examObj?.name || 'Exam',
+            entry: removedEntry,
+          })
+          toastTimerRef.current = setTimeout(() => setUndoToast(null), 5000)
+          return removeExamFromTracker(prev, examId)
+        }
+        setUndoToast(null)
+        return addExamToTracker(prev, examId)
+      })
+    },
+    [dataset.exams]
+  )
+
+  const handleUndoRemove = useCallback(() => {
+    if (!undoToast) return
+    const { examId, entry } = undoToast
+    setTrackedMap((prev) => ({ ...prev, [examId]: entry }))
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current)
+    setUndoToast(null)
+  }, [undoToast])
+
+  const handleUpdateTracked = useCallback((examId, patch) => {
+    setTrackedMap((prev) => updateTrackerEntry(prev, examId, patch))
+  }, [])
+
+  const handleReplaceTracker = useCallback((nextMap) => {
+    setTrackedMap(nextMap || {})
+  }, [])
+
+  const trackedCount = useMemo(() => {
+    if (!dataset.exams.length) return Object.keys(trackedMap).length
+    const valid = new Set(dataset.exams.map((e) => e.id))
+    return Object.keys(trackedMap).filter((id) => valid.has(id)).length
+  }, [dataset.exams, trackedMap])
+
+  const urgentAlertCount = useMemo(() => {
+    if (!dataset.exams.length) return 0
+    return getUrgentTrackerAlerts(dataset.exams, trackedMap).filter(
+      (a) => a.severity === 'critical' || a.severity === 'warning'
+    ).length
+  }, [dataset.exams, trackedMap])
+
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF8F4] text-[#141C2B]">
-      <Navbar lastUpdatedIso={dataset.last_updated_iso} examCount={dataset.exams.length} />
+      <Navbar
+        lastUpdatedIso={dataset.last_updated_iso}
+        examCount={dataset.exams.length}
+        trackedCount={trackedCount}
+        urgentAlertCount={urgentAlertCount}
+      />
 
       <main className="flex-1 mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
         {loading ? (
@@ -100,24 +190,33 @@ export default function App() {
                 <TimelinePage
                   exams={dataset.exams}
                   onOpenCutoffs={setSelectedExam}
+                  trackedMap={trackedMap}
+                  onToggleTrack={handleToggleTrack}
                 />
               }
             />
             <Route
-              path="/calendar"
+              path="/tracker"
               element={
-                <CalendarPage
+                <MyTrackerPage
                   exams={dataset.exams}
+                  trackedMap={trackedMap}
+                  onToggleTrack={handleToggleTrack}
+                  onUpdateTracked={handleUpdateTracked}
+                  onReplaceTracker={handleReplaceTracker}
                   onOpenCutoffs={setSelectedExam}
                 />
               }
             />
+            <Route path="/calendar" element={<Navigate to="/tracker" replace />} />
             <Route
               path="/eligibility"
               element={
                 <EligibilityPage
                   exams={dataset.exams}
                   onOpenCutoffs={setSelectedExam}
+                  trackedMap={trackedMap}
+                  onToggleTrack={handleToggleTrack}
                 />
               }
             />
@@ -135,12 +234,12 @@ export default function App() {
             </div>
             <p>
               Dates and cutoffs are verified semi-weekly via automated PR checks against official
-              govt/NTA/IBPS PDFs. Always cross-verify final details on the official portal before applying.
+              govt/court/NTA/IBPS notices &amp; triangulated sources. Always cross-verify final details before applying.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 shrink-0">
             <span className="font-mono text-[11px] tabular-nums">
-              Schema v{dataset.schema_version || '1.0.0'}
+              Schema v{dataset.schema_version || '1.2.0'}
             </span>
             <a
               href="./data/exams.json"
@@ -158,7 +257,40 @@ export default function App() {
         </div>
       </footer>
 
-      <CutoffDrawer exam={selectedExam} onClose={() => setSelectedExam(null)} />
+      <CutoffDrawer
+        exam={selectedExam}
+        onClose={() => setSelectedExam(null)}
+        trackedEntry={selectedExam ? trackedMap[selectedExam.id] || null : null}
+        onToggleTrack={handleToggleTrack}
+        onUpdateTracked={handleUpdateTracked}
+      />
+
+      {undoToast && (
+        <div
+          id="tracker-undo-toast"
+          role="status"
+          aria-live="polite"
+          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 rounded-xl bg-[#141C2B] px-4 py-2.5 text-xs font-medium text-white shadow-xl"
+        >
+          <span>Removed <strong>{undoToast.name}</strong> from My Tracker</span>
+          <button
+            type="button"
+            onClick={handleUndoRemove}
+            className="inline-flex items-center gap-1 rounded-md bg-white/15 px-2.5 py-1 font-semibold text-white hover:bg-white/25 transition-colors"
+          >
+            <Undo2 className="h-3.5 w-3.5" />
+            <span>Undo</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setUndoToast(null)}
+            aria-label="Dismiss notification"
+            className="text-white/70 hover:text-white"
+          >
+            <X className="h-3.5 w-3.5" />
+          </button>
+        </div>
+      )}
     </div>
   )
 }

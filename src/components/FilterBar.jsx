@@ -63,7 +63,7 @@ export default function FilterBar({
               type="search"
               value={filters.q}
               onChange={(e) => onChange({ q: e.target.value })}
-              placeholder="UPSC, Banking, GATE, Gujarat, NTA…"
+              placeholder="UPSC, High Court, BARC, UPTET, SSC MTS, State PSC…"
               className="w-full rounded-lg border border-[#D6CFC0] bg-white py-2 pl-9 pr-8 text-sm text-[#141C2B] placeholder:text-[#4B5563]/65 focus:border-[#1B3B6F] focus:outline-none focus:ring-2 focus:ring-[#1B3B6F]/15 transition"
             />
             {filters.q && (

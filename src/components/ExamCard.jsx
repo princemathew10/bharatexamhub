@@ -1,5 +1,7 @@
 import {
   ArrowUpRight,
+  BookmarkCheck,
+  BookmarkPlus,
   BookOpen,
   CheckCircle,
   Clock,
@@ -75,7 +77,13 @@ function VerificationPill({ exam }) {
   )
 }
 
-export default function ExamCard({ exam, onOpenCutoffs }) {
+export default function ExamCard({
+  exam,
+  onOpenCutoffs,
+  isTracked = false,
+  trackedStageLabel = '',
+  onToggleTrack,
+}) {
   const status = getExamStatus(exam)
   const catStyle = CATEGORY_STYLES[exam.category] || CATEGORY_STYLES['Higher Education']
   const dates = exam.important_dates || {}
@@ -105,7 +113,11 @@ export default function ExamCard({ exam, onOpenCutoffs }) {
   return (
     <article
       id={`exam-card-${exam.id}`}
-      className="group flex h-full flex-col rounded-xl border border-[#E5DFD3] bg-[#FFFFFF] p-5 shadow-[0_1px_2px_rgba(20,28,43,0.03)] transition-all duration-150 hover:border-[#CFC7B7] hover:shadow-[0_6px_20px_rgba(20,28,43,0.06)]"
+      className={`group flex h-full flex-col rounded-xl border bg-[#FFFFFF] p-5 shadow-[0_1px_2px_rgba(20,28,43,0.03)] transition-all duration-150 hover:shadow-[0_6px_20px_rgba(20,28,43,0.06)] ${
+        isTracked
+          ? 'border-[#047857]/45 ring-1 ring-[#047857]/15'
+          : 'border-[#E5DFD3] hover:border-[#CFC7B7]'
+      }`}
     >
       {/* Top badges row */}
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -119,6 +131,12 @@ export default function ExamCard({ exam, onOpenCutoffs }) {
           <span className="inline-flex items-center rounded-full border border-[#E5DFD3] bg-[#FAF8F4] px-2 py-0.5 text-[11px] font-medium text-[#4B5563]">
             {exam.exam_level}
           </span>
+          {isTracked && (
+            <span className="inline-flex items-center gap-1 rounded-full border border-[#047857]/25 bg-[#047857]/[0.08] px-2 py-0.5 text-[11px] font-semibold text-[#065F46]">
+              <BookmarkCheck className="h-3 w-3" />
+              <span>{trackedStageLabel || 'Tracked'}</span>
+            </span>
+          )}
         </div>
 
         <VerificationPill exam={exam} />
@@ -226,15 +244,42 @@ export default function ExamCard({ exam, onOpenCutoffs }) {
           </a>
         </div>
 
-        <button
-          type="button"
-          id={`open-cutoffs-${exam.id}`}
-          onClick={() => onOpenCutoffs(exam)}
-          className="inline-flex items-center gap-1.5 rounded-lg bg-[#1B3B6F] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#152E58] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B3B6F] transition-colors"
-        >
-          <SlidersHorizontal className="h-3.5 w-3.5" />
-          <span>Cutoffs &amp; Details</span>
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          {onToggleTrack && (
+            <button
+              type="button"
+              id={`track-btn-${exam.id}`}
+              onClick={() => onToggleTrack(exam.id)}
+              aria-pressed={isTracked}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B3B6F] ${
+                isTracked
+                  ? 'border-[#047857]/30 bg-[#047857]/[0.08] text-[#065F46] hover:border-[#BE123C]/40 hover:bg-[#BE123C]/[0.08] hover:text-[#9F1239]'
+                  : 'border-[#1B3B6F]/30 bg-white text-[#1B3B6F] hover:bg-[#1B3B6F]/[0.06]'
+              }`}
+            >
+              {isTracked ? (
+                <>
+                  <BookmarkCheck className="h-3.5 w-3.5" />
+                  <span>Remove from Tracker</span>
+                </>
+              ) : (
+                <>
+                  <BookmarkPlus className="h-3.5 w-3.5" />
+                  <span>Add to My Tracker</span>
+                </>
+              )}
+            </button>
+          )}
+          <button
+            type="button"
+            id={`open-cutoffs-${exam.id}`}
+            onClick={() => onOpenCutoffs(exam)}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-[#1B3B6F] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#152E58] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B3B6F] transition-colors"
+          >
+            <SlidersHorizontal className="h-3.5 w-3.5" />
+            <span>Cutoffs &amp; Details</span>
+          </button>
+        </div>
       </div>
     </article>
   )

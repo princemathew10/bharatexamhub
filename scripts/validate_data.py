@@ -15,7 +15,7 @@ SCHEMA_PATH = REPO_ROOT / "schemas" / "exam.schema.json"
 EXAMS_PATH = REPO_ROOT / "public" / "data" / "exams.json"
 PENDING_PATH = REPO_ROOT / "public" / "data" / "pending_updates.json"
 
-MIN_EXPECTED_EXAMS = 70
+MIN_EXPECTED_EXAMS = 110
 
 
 def load_json(path: Path) -> dict:

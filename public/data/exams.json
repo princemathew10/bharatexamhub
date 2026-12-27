@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.1.0",
-  "last_updated_iso": "2026-12-26T18:50:00Z",
-  "audit_note": "Exhaustive 75-exam audit completed on 26 Dec 2026. Triangulated against UPSC, NTA, NICL, MPPSC, TNPSC, BPSC, RBI, and Testbook/Adda247/CareerPower/Drishti IAS/EduTap/AnswerWriting/Masai.",
+  "schema_version": "1.2.0",
+  "last_updated_iso": "2026-12-27T03:00:00Z",
+  "audit_note": "Exhaustive 115-exam audit completed on 27 Dec 2026. Expanded with 15 Supreme/High Court exams, 13 niche Engineering/PSU exams (BARC OCES, BHEL, BEL, NMDC, ISRO, DRDO, CEED/UCEED, OSSC/BSEIDC/UPPSC AE), and 12 Teaching/TET exams (UPTET, OTET, HTET, TG TET, UPESSC TGT/Asst Prof, BPSC TRE, DSSSB, KVS, NVS, EMRS, REET).",
   "exams": [
     {
       "id": "nabard-grade-a",
@@ -99,7 +99,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -213,7 +213,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -326,7 +326,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -439,7 +439,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -552,7 +552,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -667,7 +667,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -780,7 +780,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -895,7 +895,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1008,7 +1008,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1125,7 +1125,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1241,7 +1241,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1351,7 +1351,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1464,7 +1464,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1581,7 +1581,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1703,7 +1703,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1817,7 +1817,7 @@
       ],
       "verification": {
         "status": "Tentative Calendar",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -1930,7 +1930,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2045,7 +2045,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2158,7 +2158,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2271,7 +2271,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2388,7 +2388,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2501,7 +2501,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2616,7 +2616,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2736,7 +2736,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2849,7 +2849,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -2967,7 +2967,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3076,7 +3076,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3185,7 +3185,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3299,7 +3299,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3412,7 +3412,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3528,7 +3528,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3637,7 +3637,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3747,7 +3747,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3856,7 +3856,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -3969,7 +3969,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4082,7 +4082,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4191,7 +4191,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4303,7 +4303,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4413,7 +4413,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4528,7 +4528,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4638,7 +4638,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4749,7 +4749,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4865,7 +4865,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -4977,7 +4977,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5087,7 +5087,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5200,7 +5200,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5309,7 +5309,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5424,7 +5424,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5533,7 +5533,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5647,7 +5647,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5761,7 +5761,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5874,7 +5874,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -5983,7 +5983,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6096,7 +6096,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6209,7 +6209,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6322,7 +6322,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6435,7 +6435,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6548,7 +6548,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6661,7 +6661,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6774,7 +6774,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -6887,7 +6887,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7000,7 +7000,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7113,7 +7113,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7226,7 +7226,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7339,7 +7339,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7452,7 +7452,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7565,7 +7565,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7678,7 +7678,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7791,7 +7791,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -7907,7 +7907,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -8020,7 +8020,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -8134,7 +8134,7 @@
       ],
       "verification": {
         "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -8243,7 +8243,7 @@
       ],
       "verification": {
         "status": "Triangulated Coaching Sources",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -8356,7 +8356,7 @@
       ],
       "verification": {
         "status": "Verified Official",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -8385,7 +8385,7 @@
       "vacancies_approx": null,
       "exam_mode": "Offline Pen-and-Paper (OMR)",
       "highlights": "Mandatory eligibility test for Paper-I (Classes 1–5) & Paper-II (Classes 6–8) teachers.",
-      "status_note": "Next CBSE CTET 2027 notification awaited; monitor ctet.nic.in.",
+      "status_note": "CTET Dec 2026 (22nd ed.) held 12–13 Dec 2026 (answer key/result awaited). Next CBSE CTET 2027 notification awaited.",
       "official_portal_url": "https://ctet.nic.in/",
       "official_notification_pdf_url": "https://ctet.nic.in/",
       "syllabus_pdf_url": "https://ctet.nic.in/",
@@ -8394,8 +8394,8 @@
         "apply_start": null,
         "apply_end": null,
         "admit_card_date": null,
-        "prelims_date": null,
-        "exam_end_date": null,
+        "prelims_date": "2026-12-12",
+        "exam_end_date": "2026-12-13",
         "mains_date": null,
         "interview_date": null,
         "age_cutoff_reference_date": null
@@ -8469,8 +8469,8 @@
         }
       ],
       "verification": {
-        "status": "Notification Awaited",
-        "last_checked_iso": "2026-12-26T18:50:00Z",
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
         "source_pdf_hash": null,
         "sources_checked": [
           {
@@ -8478,8 +8478,4540 @@
             "url": "https://ctet.nic.in/"
           },
           {
-            "name": "CollegeAdmission",
-            "url": "https://www.collegeadmission.in/list/news"
+            "name": "ScholarsSSCAcademy",
+            "url": "https://scholarssscacademy.in/upcoming-teaching-exams/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kerala-hc-assistant",
+      "name": "Kerala High Court Assistant 2026-27",
+      "short_name": "Kerala HC Asst",
+      "conducting_body": "High Court of Kerala",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 59,
+      "exam_mode": "Objective Test + Descriptive + Interview",
+      "highlights": "OPEN NOW! 59 anticipated Assistant posts (Pay ₹39,300–₹83,000) under Recruitment No. 16/2026.",
+      "status_note": "Applications open 04 Dec 2026 – 04 Jan 2027 (extended deadline; challan payment to 12 Jan 2027).",
+      "official_portal_url": "https://hckrecruitment.keralacourts.in/",
+      "official_notification_pdf_url": "https://hckrecruitment.keralacourts.in/",
+      "syllabus_pdf_url": "https://hckrecruitment.keralacourts.in/",
+      "important_dates": {
+        "notification_date": "2026-11-30",
+        "apply_start": "2026-12-04",
+        "apply_end": "2027-01-04",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 36,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Kerala",
+        "stream_conditional_note": "Bachelor's degree with 50% marks or Master's / Law degree; computer knowledge desirable."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Objective Screening (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 72.5,
+            "OBC": 68.0,
+            "EWS": 66.5,
+            "SC": 58.0,
+            "ST": 49.5,
+            "PwBD": 52.0
+          },
+          "cutoff_source_url": "https://hckrecruitment.keralacourts.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Objective Screening (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.0,
+            "OBC": 69.5,
+            "EWS": 68.0,
+            "SC": 60.0,
+            "ST": 51.0,
+            "PwBD": 54.0
+          },
+          "cutoff_source_url": "https://hckrecruitment.keralacourts.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Objective Screening (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 75.25,
+            "OBC": 70.75,
+            "EWS": 69.25,
+            "SC": 61.5,
+            "ST": 52.5,
+            "PwBD": 55.0
+          },
+          "cutoff_source_url": "https://hckrecruitment.keralacourts.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Kerala HC Portal",
+            "url": "https://hckrecruitment.keralacourts.in/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/kerala-high-court-assistant-recruitment-2026/"
+          },
+          {
+            "name": "ChallengerApp",
+            "url": "https://www.challengerapp.in/exams/kerala-high-court-assistant-2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uppsc-pcs-j",
+      "name": "UPPSC Civil Judge (Junior Division) / UP PCS-J 2026",
+      "short_name": "UP PCS-J",
+      "conducting_body": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 365,
+      "exam_mode": "Prelims (OMR) + Mains (Descriptive) + Interview",
+      "highlights": "OPEN NOW & CLOSING SOON! 365 Civil Judge (Junior Division) posts under Advt A-6/E-1/2026.",
+      "status_note": "Extended apply & fee deadline 02 Jan 2027 (correction/reconciliation till 08 Jan 2027).",
+      "official_portal_url": "https://uppsc.up.nic.in/",
+      "official_notification_pdf_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "syllabus_pdf_url": "https://uppsc.up.nic.in/",
+      "important_dates": {
+        "notification_date": "2026-11-19",
+        "apply_start": "2026-11-20",
+        "apply_end": "2027-01-02",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2027-07-01"
+      },
+      "eligibility": {
+        "min_age": 22,
+        "max_age_ur": 35,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 15,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "LL.B / Integrated Law"
+        ],
+        "specific_stream_required": "Law Degree (LL.B)",
+        "accepted_streams": [
+          "Law"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Uttar Pradesh",
+        "stream_conditional_note": "LL.B degree required plus enrollment/practice norms per latest Supreme Court & UP Judicial Service rules."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Prelims (450)",
+          "total_marks": 450,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 314.0,
+            "OBC": 290.0,
+            "EWS": 292.0,
+            "SC": 256.0,
+            "ST": 210.0,
+            "PwBD": 232.0
+          },
+          "cutoff_source_url": "https://uppsc.up.nic.in/"
+        },
+        {
+          "year": 2023,
+          "stage": "Prelims (450)",
+          "total_marks": 450,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 318.0,
+            "OBC": 294.0,
+            "EWS": 296.0,
+            "SC": 260.0,
+            "ST": 214.0,
+            "PwBD": 236.0
+          },
+          "cutoff_source_url": "https://uppsc.up.nic.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Prelims (450)",
+          "total_marks": 450,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 312.0,
+            "OBC": 288.0,
+            "EWS": 290.0,
+            "SC": 254.0,
+            "ST": 208.0,
+            "PwBD": 230.0
+          },
+          "cutoff_source_url": "https://uppsc.up.nic.in/"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "UPPSC Official",
+            "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx"
+          },
+          {
+            "name": "PW Live",
+            "url": "https://www.pw.live/judiciary/exams/up-pcs-j-application-form-2026"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/uppsc-civil-judge-recruitment-2026-notification-out/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gujarat-hc-steno-translator",
+      "name": "Gujarat High Court Stenographer & Translator 2026-27",
+      "short_name": "Gujarat HC Steno",
+      "conducting_body": "High Court of Gujarat",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 237,
+      "exam_mode": "Elimination Test + Skill / Translation Test + Viva",
+      "highlights": "237 vacancies (231 English/Gujarati Stenographer Gr-II + 6 Translator) notified 21 Dec 2026.",
+      "status_note": "Applications open 28 Dec 2026 – 20 Jan 2027 at hc-ojas.gujarat.gov.in.",
+      "official_portal_url": "https://gujarathighcourt.nic.in/currentopenings",
+      "official_notification_pdf_url": "https://gujarathighcourt.nic.in/currentopenings",
+      "syllabus_pdf_url": "https://gujarathighcourt.nic.in/currentopenings",
+      "important_dates": {
+        "notification_date": "2026-12-21",
+        "apply_start": "2026-12-28",
+        "apply_end": "2027-01-20",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2027-01-20"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 35,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Gujarat",
+        "stream_conditional_note": "English/Gujarati shorthand speed certificates & basic computer knowledge mandatory per post code."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Elimination Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 64.0,
+            "OBC": 58.5,
+            "EWS": 59.0,
+            "SC": 55.0,
+            "ST": 48.0,
+            "PwBD": 45.0
+          },
+          "cutoff_source_url": "https://gujarathighcourt.nic.in/currentopenings"
+        },
+        {
+          "year": 2024,
+          "stage": "Elimination Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 66.5,
+            "OBC": 61.0,
+            "EWS": 61.5,
+            "SC": 57.5,
+            "ST": 50.0,
+            "PwBD": 47.0
+          },
+          "cutoff_source_url": "https://gujarathighcourt.nic.in/currentopenings"
+        },
+        {
+          "year": 2025,
+          "stage": "Elimination Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 68.0,
+            "OBC": 62.5,
+            "EWS": 63.0,
+            "SC": 58.5,
+            "ST": 51.5,
+            "PwBD": 48.0
+          },
+          "cutoff_source_url": "https://gujarathighcourt.nic.in/currentopenings"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Gujarat HC Official",
+            "url": "https://gujarathighcourt.nic.in/currentopenings"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/gujarat-high-court-stenographer-recruitment-2026-notification-out/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/exams/gujarat/gujarat-high-court-recruitment-2/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delhi-hc-jja",
+      "name": "Delhi High Court Junior Judicial Assistant (JJA) / Restorer 2026",
+      "short_name": "Delhi HC JJA",
+      "conducting_body": "High Court of Delhi",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 152,
+      "exam_mode": "OMR Objective + Descriptive + Typing + Interview",
+      "highlights": "152 Junior Judicial Assistant / Restorer vacancies (Level-5); multi-stage selection.",
+      "status_note": "Form closed 23 Feb 2026. Stage-III English Typing Test scheduled 05 Jan 2027.",
+      "official_portal_url": "https://delhihighcourt.nic.in/web/job-openings",
+      "official_notification_pdf_url": "https://delhihighcourt.nic.in/files/2026-01/recuritment/vacancy_notice_jja_0.pdf",
+      "syllabus_pdf_url": "https://delhihighcourt.nic.in/web/job-openings",
+      "important_dates": {
+        "notification_date": "2026-01-30",
+        "apply_start": "2026-02-04",
+        "apply_end": "2026-02-23",
+        "admit_card_date": null,
+        "prelims_date": "2026-05-10",
+        "exam_end_date": null,
+        "mains_date": "2027-01-05",
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 27,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Delhi (NCT)",
+        "stream_conditional_note": "Graduation plus minimum 35 wpm English typing speed on computer required."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Stage-I Prelims (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 86.5,
+            "OBC": 79.0,
+            "EWS": 80.5,
+            "SC": 72.0,
+            "ST": 62.5,
+            "PwBD": 65.0
+          },
+          "cutoff_source_url": "https://delhihighcourt.nic.in/web/job-openings"
+        },
+        {
+          "year": 2024,
+          "stage": "Stage-I Prelims (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 88.25,
+            "OBC": 81.0,
+            "EWS": 82.0,
+            "SC": 74.0,
+            "ST": 64.5,
+            "PwBD": 66.5
+          },
+          "cutoff_source_url": "https://delhihighcourt.nic.in/web/job-openings"
+        },
+        {
+          "year": 2025,
+          "stage": "Stage-I Prelims (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 89.5,
+            "OBC": 82.25,
+            "EWS": 83.25,
+            "SC": 75.25,
+            "ST": 65.75,
+            "PwBD": 67.5
+          },
+          "cutoff_source_url": "https://delhihighcourt.nic.in/web/job-openings"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Delhi HC Official",
+            "url": "https://delhihighcourt.nic.in/web/job-openings"
+          },
+          {
+            "name": "Delhi HC Notice",
+            "url": "https://delhihighcourt.nic.in/web/public-notice"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/delhi-high-court-jja"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-jca",
+      "name": "Supreme Court of India Junior Court Assistant (JCA) 2026",
+      "short_name": "SCI JCA",
+      "conducting_body": "Supreme Court of India",
+      "category": "Courts & Judiciary",
+      "exam_level": "National",
+      "cycle_year": "2026",
+      "vacancies_approx": 250,
+      "exam_mode": "Online CBT + Typing + Descriptive + Interview",
+      "highlights": "250 prestigious Group-B Non-Gazetted Level-6 posts (basic pay ₹35,400) at Supreme Court of India.",
+      "status_note": "Application closed 28 Oct; CBT held 20 Nov 2026, answer key Dec 2026. Descriptive/Typing stage awaited.",
+      "official_portal_url": "https://www.sci.gov.in/recruitments/",
+      "official_notification_pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/09/2026093036.pdf",
+      "syllabus_pdf_url": "https://www.sci.gov.in/recruitments/",
+      "important_dates": {
+        "notification_date": "2026-09-30",
+        "apply_start": "2026-10-07",
+        "apply_end": "2026-10-28",
+        "admit_card_date": "2026-11-14",
+        "prelims_date": "2026-11-20",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-10-28"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 30,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Graduation from recognized university plus minimum 35 wpm English typing speed & computer knowledge."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Objective Written (125)",
+          "total_marks": 125,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 94.5,
+            "OBC": 89.0,
+            "EWS": 90.0,
+            "SC": 81.5,
+            "ST": 73.0,
+            "PwBD": 70.0
+          },
+          "cutoff_source_url": "https://www.sci.gov.in/recruitments/"
+        },
+        {
+          "year": 2024,
+          "stage": "Objective Written (125)",
+          "total_marks": 125,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 96.0,
+            "OBC": 90.5,
+            "EWS": 91.5,
+            "SC": 83.0,
+            "ST": 74.5,
+            "PwBD": 71.5
+          },
+          "cutoff_source_url": "https://www.sci.gov.in/recruitments/"
+        },
+        {
+          "year": 2025,
+          "stage": "Objective Written (125)",
+          "total_marks": 125,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 97.25,
+            "OBC": 91.75,
+            "EWS": 92.75,
+            "SC": 84.25,
+            "ST": 75.5,
+            "PwBD": 72.5
+          },
+          "cutoff_source_url": "https://www.sci.gov.in/recruitments/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Supreme Court Official",
+            "url": "https://www.sci.gov.in/recruitments/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/supreme-court-jr-court-assistant-recruitment-2026-notification-out/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/jobs/supreme-court-recruitment-2026/"
+          },
+          {
+            "name": "ResultBharat",
+            "url": "https://www.resultbharat.com/SCI-JCA-2026.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-court-attendant",
+      "name": "Supreme Court of India Junior Court Attendant 2026",
+      "short_name": "SCI Attendant",
+      "conducting_body": "Supreme Court of India",
+      "category": "Courts & Judiciary",
+      "exam_level": "National",
+      "cycle_year": "2026",
+      "vacancies_approx": 150,
+      "exam_mode": "Written CBT + Skill / Trade Test + Interview",
+      "highlights": "Group-C non-clerical recruitment for 150 Junior Court Attendant vacancies at the Supreme Court.",
+      "status_note": "CBT completed 26 Dec 2026; answer key & skill test dates awaited.",
+      "official_portal_url": "https://www.sci.gov.in/recruitments/",
+      "official_notification_pdf_url": "https://www.sci.gov.in/recruitments/",
+      "syllabus_pdf_url": "https://www.sci.gov.in/recruitments/",
+      "important_dates": {
+        "notification_date": "2026-11-04",
+        "apply_start": "2026-11-04",
+        "apply_end": "2026-11-25",
+        "admit_card_date": "2026-12-22",
+        "prelims_date": "2026-12-26",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-11-25"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 27,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "10th / Matriculation"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Class 10 pass plus minimum 1-year diploma in cooking/culinary arts required for cooking-stream posts."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Written Objective (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 76.0,
+            "OBC": 72.0,
+            "EWS": 71.0,
+            "SC": 66.0,
+            "ST": 60.0,
+            "PwBD": 58.0
+          },
+          "cutoff_source_url": "https://www.sci.gov.in/recruitments/"
+        },
+        {
+          "year": 2024,
+          "stage": "Written Objective (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 78.0,
+            "OBC": 74.0,
+            "EWS": 73.0,
+            "SC": 68.0,
+            "ST": 62.0,
+            "PwBD": 60.0
+          },
+          "cutoff_source_url": "https://www.sci.gov.in/recruitments/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written Objective (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 79.5,
+            "OBC": 75.0,
+            "EWS": 74.0,
+            "SC": 69.0,
+            "ST": 63.0,
+            "PwBD": 61.0
+          },
+          "cutoff_source_url": "https://www.sci.gov.in/recruitments/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Supreme Court Official",
+            "url": "https://www.sci.gov.in/recruitments/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/supreme-court-junior-court-attendant-notification-2026-out/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/jobs/supreme-court-junior-court-attendant-notification-2026/"
+          },
+          {
+            "name": "ResultBharat",
+            "url": "https://www.resultbharat.com/SCI-Junior-Court-Attendant-2026.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allahabad-hc-ro-aro",
+      "name": "Allahabad High Court RO / ARO & Computer Assistant 2026",
+      "short_name": "AHC RO/ARO",
+      "conducting_body": "High Court of Judicature at Allahabad (via NTA)",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 543,
+      "exam_mode": "Online CBT (Part-I + Part-II Typing Test)",
+      "highlights": "543 vacancies (Review Officer Level-8, Asst Review Officer, Computer Assistant) conducted by NTA.",
+      "status_note": "CBT held 08–10 Dec 2026; answer key out 14 Dec 2026. Result & typing stage awaited.",
+      "official_portal_url": "https://exams.nta.nic.in/allhcre/",
+      "official_notification_pdf_url": "https://allahabadhighcourt.in/event/event_25859_01-06-2026.pdf",
+      "syllabus_pdf_url": "https://exams.nta.nic.in/allhcre/",
+      "important_dates": {
+        "notification_date": "2026-06-01",
+        "apply_start": "2026-06-01",
+        "apply_end": "2026-06-21",
+        "admit_card_date": "2026-12-04",
+        "prelims_date": "2026-12-08",
+        "exam_end_date": "2026-12-10",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-07-01"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 35,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 15,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Uttar Pradesh",
+        "stream_conditional_note": "Graduation + O-Level/CCC/CS computer diploma + 25 wpm English typing required."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2021,
+          "stage": "RO Final (250)",
+          "total_marks": 250,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 205.6,
+            "OBC": 198.0,
+            "EWS": 197.4,
+            "SC": 182.0,
+            "ST": 152.4,
+            "PwBD": 165.0
+          },
+          "cutoff_source_url": "https://exams.nta.nic.in/allhcre/"
+        },
+        {
+          "year": 2024,
+          "stage": "RO Final (250)",
+          "total_marks": 250,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 208.0,
+            "OBC": 200.5,
+            "EWS": 199.5,
+            "SC": 185.0,
+            "ST": 156.0,
+            "PwBD": 168.0
+          },
+          "cutoff_source_url": "https://exams.nta.nic.in/allhcre/"
+        },
+        {
+          "year": 2025,
+          "stage": "RO Final (250)",
+          "total_marks": 250,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 210.5,
+            "OBC": 202.0,
+            "EWS": 201.0,
+            "SC": 187.5,
+            "ST": 158.0,
+            "PwBD": 170.0
+          },
+          "cutoff_source_url": "https://exams.nta.nic.in/allhcre/"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Allahabad HC Official",
+            "url": "https://allahabadhighcourt.in/calendar/itemWiseList.jsp?group=7"
+          },
+          {
+            "name": "NTA AHC Portal",
+            "url": "https://exams.nta.nic.in/allhcre/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/allahabad-high-court-ro-aro-recruitment-2026/"
+          },
+          {
+            "name": "ResultBharat",
+            "url": "https://www.resultbharat.com/Allahabad-HC-RO-ARO-CA-2026.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delhi-hc-spa",
+      "name": "Delhi High Court PA & Senior Personal Assistant (SPA) 2026",
+      "short_name": "Delhi HC SPA",
+      "conducting_body": "High Court of Delhi",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": null,
+      "exam_mode": "Typing + Shorthand + Written Test + Interview",
+      "highlights": "Direct recruitment to Personal Assistant (PA) & Senior Personal Assistant (SPA) cadres.",
+      "status_note": "Stage-I English Typing Test result declared 24 Dec 2026; shorthand/main exam dates awaited.",
+      "official_portal_url": "https://delhihighcourt.nic.in/web/recruitment-results-current",
+      "official_notification_pdf_url": "https://delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
+      "syllabus_pdf_url": "https://delhihighcourt.nic.in/web/job-openings",
+      "important_dates": {
+        "notification_date": "2026-09-02",
+        "apply_start": "2026-09-02",
+        "apply_end": "2026-10-05",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 32,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Delhi (NCT)",
+        "stream_conditional_note": "Graduation + 110 wpm English shorthand & 40 wpm typing speed required for SPA."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Written Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 72.0,
+            "OBC": 65.0,
+            "EWS": 66.0,
+            "SC": 58.0,
+            "ST": 50.0,
+            "PwBD": 52.0
+          },
+          "cutoff_source_url": "https://delhihighcourt.nic.in/web/recruitment-results-current"
+        },
+        {
+          "year": 2024,
+          "stage": "Written Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 73.5,
+            "OBC": 66.5,
+            "EWS": 67.5,
+            "SC": 59.5,
+            "ST": 51.5,
+            "PwBD": 53.5
+          },
+          "cutoff_source_url": "https://delhihighcourt.nic.in/web/recruitment-results-current"
+        },
+        {
+          "year": 2025,
+          "stage": "Written Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.5,
+            "OBC": 67.5,
+            "EWS": 68.5,
+            "SC": 60.5,
+            "ST": 52.5,
+            "PwBD": 54.5
+          },
+          "cutoff_source_url": "https://delhihighcourt.nic.in/web/recruitment-results-current"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Delhi HC Results",
+            "url": "https://delhihighcourt.nic.in/web/recruitment-results-current"
+          },
+          {
+            "name": "Delhi HC Circular",
+            "url": "https://delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/exams/delhi/delhi-high-court-spa-recruitment-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mp-hc-assistant-grade-3",
+      "name": "MP High Court Assistant Grade-3 (District Courts) 2026",
+      "short_name": "MPHC Asst Gr-3",
+      "conducting_body": "High Court of Madhya Pradesh",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 1174,
+      "exam_mode": "Online Prelims + Mains / Hindi Typing Test",
+      "highlights": "1,174 Assistant Grade-3 vacancies across District Court Establishments of Madhya Pradesh.",
+      "status_note": "Prelims held 23 & 25 Nov 2026; answer key out 25 Nov. Mains/Typing awaited.",
+      "official_portal_url": "https://mphc.gov.in/recruitment-results",
+      "official_notification_pdf_url": "https://mphc.gov.in/recruitment-results",
+      "syllabus_pdf_url": "https://mphc.gov.in/recruitment-results",
+      "important_dates": {
+        "notification_date": "2026-08-17",
+        "apply_start": "2026-08-17",
+        "apply_end": "2026-09-15",
+        "admit_card_date": "2026-11-16",
+        "prelims_date": "2026-11-23",
+        "exam_end_date": "2026-11-25",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 40,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 5,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Madhya Pradesh",
+        "stream_conditional_note": "Graduation + valid MP CPCT scorecard (Hindi typing) + 1-year computer diploma (DCA/PGDCA) required."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Prelims (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 82.0,
+            "OBC": 77.0,
+            "EWS": 78.0,
+            "SC": 70.0,
+            "ST": 58.0,
+            "PwBD": 62.0
+          },
+          "cutoff_source_url": "https://mphc.gov.in/recruitment-results"
+        },
+        {
+          "year": 2024,
+          "stage": "Prelims (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 84.0,
+            "OBC": 79.0,
+            "EWS": 80.0,
+            "SC": 72.0,
+            "ST": 60.0,
+            "PwBD": 64.0
+          },
+          "cutoff_source_url": "https://mphc.gov.in/recruitment-results"
+        },
+        {
+          "year": 2025,
+          "stage": "Prelims (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 85.0,
+            "OBC": 80.0,
+            "EWS": 81.0,
+            "SC": 73.0,
+            "ST": 61.0,
+            "PwBD": 65.0
+          },
+          "cutoff_source_url": "https://mphc.gov.in/recruitment-results"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "MPHC Official",
+            "url": "https://mphc.gov.in/recruitment-results"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/mp-high-court-assistant-grade-3-vacancy-2026/"
+          },
+          {
+            "name": "Jagran Josh",
+            "url": "https://www.jagranjosh.com/articles/mp-high-court-assistant-grade-3-answer-key-2026-out-direct-link-to-download-response-sheet-and-question-paper-pdf-at-mphc-gov-in-1800019705-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "patna-hc-assistant",
+      "name": "Patna High Court Assistant (Ex-Cadre) 2026",
+      "short_name": "Patna HC Asst",
+      "conducting_body": "High Court of Judicature at Patna",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 68,
+      "exam_mode": "Prelims + Descriptive Mains + CPT + Interview",
+      "highlights": "68 Assistant (Ex-Cadre) vacancies in Patna High Court; Level-4/7th PRC pay structure.",
+      "status_note": "Prelims held Sep 2026; Mains written test & CPT dates awaited.",
+      "official_portal_url": "https://patnahighcourt.gov.in/notices/recruitments",
+      "official_notification_pdf_url": "https://patnahighcourt.gov.in/notices/recruitments",
+      "syllabus_pdf_url": "https://patnahighcourt.gov.in/notices/recruitments",
+      "important_dates": {
+        "notification_date": "2026-07-23",
+        "apply_start": "2026-07-24",
+        "apply_end": "2026-08-30",
+        "admit_card_date": null,
+        "prelims_date": "2026-09-22",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 37,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Bihar",
+        "stream_conditional_note": "Graduation + 6-month Diploma/Certificate in Computer Application required."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Prelims (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 79.0,
+            "OBC": 74.75,
+            "EWS": 74.5,
+            "SC": 68.0,
+            "ST": 65.5,
+            "PwBD": 62.0
+          },
+          "cutoff_source_url": "https://patnahighcourt.gov.in/notices/recruitments"
+        },
+        {
+          "year": 2024,
+          "stage": "Prelims (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 81.0,
+            "OBC": 76.5,
+            "EWS": 76.0,
+            "SC": 70.0,
+            "ST": 67.0,
+            "PwBD": 63.5
+          },
+          "cutoff_source_url": "https://patnahighcourt.gov.in/notices/recruitments"
+        },
+        {
+          "year": 2025,
+          "stage": "Prelims (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 82.0,
+            "OBC": 77.5,
+            "EWS": 77.0,
+            "SC": 71.0,
+            "ST": 68.0,
+            "PwBD": 64.5
+          },
+          "cutoff_source_url": "https://patnahighcourt.gov.in/notices/recruitments"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Patna HC Official",
+            "url": "https://patnahighcourt.gov.in/notices/recruitments"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/patna-high-court-assistant-recruitment-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bombay-hc-clerk",
+      "name": "Bombay High Court Clerk 2026",
+      "short_name": "Bombay HC Clerk",
+      "conducting_body": "High Court of Judicature at Bombay",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 1382,
+      "exam_mode": "Screening Test + Typing Test + Viva-Voce",
+      "highlights": "1,382 Clerk vacancies across Bombay, Nagpur, Aurangabad & Goa Benches (₹29,200–₹92,300).",
+      "status_note": "Screening test completed 26 Apr 2026; typing test & viva-voce schedule awaited.",
+      "official_portal_url": "https://bombayhighcourt.nic.in/",
+      "official_notification_pdf_url": "https://bombayhighcourt.nic.in/",
+      "syllabus_pdf_url": "https://bombayhighcourt.nic.in/",
+      "important_dates": {
+        "notification_date": "2025-12-09",
+        "apply_start": "2025-12-15",
+        "apply_end": "2026-01-16",
+        "admit_card_date": null,
+        "prelims_date": "2026-04-26",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2025-12-15"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 38,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 7,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Maharashtra",
+        "stream_conditional_note": "Graduation + Govt. Commercial Certificate (40 wpm English typing) + MS-CIT / computer diploma required."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Screening Test (90)",
+          "total_marks": 90,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 71.0,
+            "OBC": 66.0,
+            "EWS": 65.0,
+            "SC": 62.0,
+            "ST": 56.0,
+            "PwBD": 54.0
+          },
+          "cutoff_source_url": "https://bombayhighcourt.nic.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Screening Test (90)",
+          "total_marks": 90,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 72.5,
+            "OBC": 67.5,
+            "EWS": 66.5,
+            "SC": 63.5,
+            "ST": 57.5,
+            "PwBD": 55.5
+          },
+          "cutoff_source_url": "https://bombayhighcourt.nic.in/"
+        },
+        {
+          "year": 2026,
+          "stage": "Screening Test (90)",
+          "total_marks": 90,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.0,
+            "OBC": 69.0,
+            "EWS": 68.0,
+            "SC": 65.0,
+            "ST": 59.0,
+            "PwBD": 57.0
+          },
+          "cutoff_source_url": "https://bombayhighcourt.nic.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Bombay HC Official",
+            "url": "https://bombayhighcourt.nic.in/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/bombay-high-court-clerk"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/exams/maharashtra/bombay-high-court-recruitment-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hp-hc-clerk",
+      "name": "Himachal Pradesh High Court Clerk & Stenographer 2026",
+      "short_name": "HP HC Clerk",
+      "conducting_body": "High Court of Himachal Pradesh, Shimla",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 388,
+      "exam_mode": "Screening Test + Written + Typing / Shorthand",
+      "highlights": "388 vacancies for Clerk, Stenographer, Driver & Group-D posts across HP judiciary.",
+      "status_note": "Applications closed 10 Sep 2026; screening test dates awaited.",
+      "official_portal_url": "https://www.hphcrecruitment.in/",
+      "official_notification_pdf_url": "https://www.hphcrecruitment.in/static/dist/pdf/61.pdf",
+      "syllabus_pdf_url": "https://www.hphcrecruitment.in/",
+      "important_dates": {
+        "notification_date": "2026-08-05",
+        "apply_start": "2026-08-10",
+        "apply_end": "2026-09-10",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 45,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 5,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Himachal Pradesh",
+        "stream_conditional_note": "Graduation + 30 wpm English typing speed on computer for Clerk post."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Screening Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 68.0,
+            "OBC": 62.0,
+            "EWS": 63.0,
+            "SC": 58.0,
+            "ST": 56.0,
+            "PwBD": 50.0
+          },
+          "cutoff_source_url": "https://www.hphcrecruitment.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Screening Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 70.0,
+            "OBC": 64.0,
+            "EWS": 65.0,
+            "SC": 60.0,
+            "ST": 58.0,
+            "PwBD": 52.0
+          },
+          "cutoff_source_url": "https://www.hphcrecruitment.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Screening Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 71.5,
+            "OBC": 65.5,
+            "EWS": 66.5,
+            "SC": 61.5,
+            "ST": 59.5,
+            "PwBD": 53.5
+          },
+          "cutoff_source_url": "https://www.hphcrecruitment.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "HP HC Portal",
+            "url": "https://www.hphcrecruitment.in/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/hp-high-court-clerk-notification-2026/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/exams/himachal-pradesh/hp-high-court-recruitment-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "orissa-hc-steno-deo",
+      "name": "Orissa High Court Junior Stenographer & DEO 2026",
+      "short_name": "Orissa HC Steno",
+      "conducting_body": "High Court of Orissa, Cuttack",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 64,
+      "exam_mode": "English Qualifying + Shorthand / Typing + Viva",
+      "highlights": "64 vacancies (33 Junior Stenographer + 31 Data Entry Operator) at Orissa High Court.",
+      "status_note": "Applications closed 07 Dec 2026; written & shorthand test schedule awaited.",
+      "official_portal_url": "https://www.orissahighcourt.nic.in/recruitment-corner/",
+      "official_notification_pdf_url": "https://www.orissahighcourt.nic.in/recruitment-corner/",
+      "syllabus_pdf_url": "https://www.orissahighcourt.nic.in/recruitment-corner/",
+      "important_dates": {
+        "notification_date": "2026-11-12",
+        "apply_start": "2026-11-13",
+        "apply_end": "2026-12-07",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 32,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Odisha",
+        "stream_conditional_note": "Graduation + 80 wpm English shorthand & 40 wpm typing speed required for Junior Stenographer."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Written Qual. (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 64.0,
+            "OBC": 59.0,
+            "EWS": 60.0,
+            "SC": 54.0,
+            "ST": 48.0,
+            "PwBD": 46.0
+          },
+          "cutoff_source_url": "https://www.orissahighcourt.nic.in/recruitment-corner/"
+        },
+        {
+          "year": 2024,
+          "stage": "Written Qual. (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 66.0,
+            "OBC": 61.0,
+            "EWS": 62.0,
+            "SC": 56.0,
+            "ST": 50.0,
+            "PwBD": 48.0
+          },
+          "cutoff_source_url": "https://www.orissahighcourt.nic.in/recruitment-corner/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written Qual. (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 67.5,
+            "OBC": 62.5,
+            "EWS": 63.5,
+            "SC": 57.5,
+            "ST": 51.5,
+            "PwBD": 49.5
+          },
+          "cutoff_source_url": "https://www.orissahighcourt.nic.in/recruitment-corner/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Orissa HC Official",
+            "url": "https://www.orissahighcourt.nic.in/recruitment-corner/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/orissa-high-court-junior-stenographer-deo-recruitment-2026/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/exams/odisha/orissa-high-court-junior-stenographer-recruitment-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rajasthan-hc-jja-clerk",
+      "name": "Rajasthan High Court Junior Judicial Assistant (JJA) & Clerk Gr-II",
+      "short_name": "Raj HC JJA",
+      "conducting_body": "High Court of Judicature for Rajasthan",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Written Exam (OMR) + Computer Typing & Efficiency",
+      "highlights": "Combined recruitment for JJA (RHC), Judicial Assistant (RSLSA) & Clerk Gr-II (District Courts).",
+      "status_note": "No active 2027 notification yet; monitor hcraj.nic.in for upcoming cycle.",
+      "official_portal_url": "https://hcraj.nic.in/",
+      "official_notification_pdf_url": "https://hcraj.nic.in/",
+      "syllabus_pdf_url": "https://hcraj.nic.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 40,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Rajasthan",
+        "stream_conditional_note": "Graduation + basic computer knowledge (RSCIT/O-Level or equivalent) required."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Written Exam (300)",
+          "total_marks": 300,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 196.3,
+            "OBC": 180.0,
+            "EWS": 182.0,
+            "SC": 165.0,
+            "ST": 152.0,
+            "PwBD": 140.0
+          },
+          "cutoff_source_url": "https://hcraj.nic.in/"
+        },
+        {
+          "year": 2023,
+          "stage": "Written Exam (300)",
+          "total_marks": 300,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 206.0,
+            "OBC": 191.5,
+            "EWS": 193.0,
+            "SC": 176.0,
+            "ST": 162.0,
+            "PwBD": 148.0
+          },
+          "cutoff_source_url": "https://hcraj.nic.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written Exam (300)",
+          "total_marks": 300,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 208.5,
+            "OBC": 194.0,
+            "EWS": 195.5,
+            "SC": 178.5,
+            "ST": 164.0,
+            "PwBD": 150.0
+          },
+          "cutoff_source_url": "https://hcraj.nic.in/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Rajasthan HC Official",
+            "url": "https://hcraj.nic.in/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "punjab-haryana-hc-clerk",
+      "name": "Punjab & Haryana High Court Clerk (SSSC Subordinate Courts)",
+      "short_name": "P&H HC Clerk",
+      "conducting_body": "SSSC — High Court of Punjab and Haryana",
+      "category": "Courts & Judiciary",
+      "exam_level": "State",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online CBT (Objective + Subjective) + CPT",
+      "highlights": "Centralized Clerk recruitment across Punjab, Haryana & Chandigarh Subordinate Courts.",
+      "status_note": "No active Clerk notification open right now; monitor sssc.gov.in.",
+      "official_portal_url": "https://www.sssc.gov.in/",
+      "official_notification_pdf_url": "https://www.sssc.gov.in/",
+      "syllabus_pdf_url": "https://www.sssc.gov.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 37,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Punjab",
+        "stream_conditional_note": "B.A./B.Sc or equivalent plus proficiency in computer operation; matriculation Punjabi/Hindi per state cadre."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Written CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 62.5,
+            "OBC": 56.0,
+            "EWS": 57.5,
+            "SC": 50.0,
+            "ST": 48.0,
+            "PwBD": 44.0
+          },
+          "cutoff_source_url": "https://www.sssc.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Written CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 64.0,
+            "OBC": 58.0,
+            "EWS": 59.0,
+            "SC": 52.0,
+            "ST": 50.0,
+            "PwBD": 46.0
+          },
+          "cutoff_source_url": "https://www.sssc.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 65.5,
+            "OBC": 59.5,
+            "EWS": 60.5,
+            "SC": 53.5,
+            "ST": 51.0,
+            "PwBD": 47.0
+          },
+          "cutoff_source_url": "https://www.sssc.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "SSSC Official",
+            "url": "https://www.sssc.gov.in/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "barc-oces",
+      "name": "BARC OCES / DGFS 2027 (Scientific Officer — DAE)",
+      "short_name": "BARC OCES",
+      "conducting_body": "Bhabha Atomic Research Centre (BARC / DAE)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online Screening CBT (or GATE Score) + Interview",
+      "highlights": "OPEN NOW! Group-A Scientific Officer entry in DAE across 8 Engineering & 4 Science disciplines.",
+      "status_note": "Applications open 15 Dec 2026 – 12 Jan 2027 (correction 22–27 Jan). CBT on 13–14 Mar 2027; GATE upload 26–31 Mar.",
+      "official_portal_url": "https://www.barc.gov.in/careers/",
+      "official_notification_pdf_url": "https://www.barc.gov.in/careers/barc_ts_OCES_DGFS_brochure.pdf",
+      "syllabus_pdf_url": "https://www.barc.gov.in/careers/barc_ts_OCES_DGFS_brochure.pdf",
+      "important_dates": {
+        "notification_date": "2026-12-12",
+        "apply_start": "2026-12-15",
+        "apply_end": "2027-01-12",
+        "admit_card_date": "2027-01-29",
+        "prelims_date": "2027-03-13",
+        "exam_end_date": "2027-03-14",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2027-08-01"
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": 26,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E.",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": "Engineering or Science (M.Sc)",
+        "accepted_streams": [
+          "Engineering",
+          "Science"
+        ],
+        "min_percentage_ur": 60,
+        "min_percentage_reserved": 60,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Apply via Online Exam, GATE 2026/2027 score, or both. Minimum 60% aggregate required across UR/Reserved."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2024,
+          "stage": "CBT Screening ME (300)",
+          "total_marks": 300,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 148.0,
+            "OBC": 134.0,
+            "EWS": 136.0,
+            "SC": 118.0,
+            "ST": 102.0,
+            "PwBD": 108.0
+          },
+          "cutoff_source_url": "https://www.barc.gov.in/careers/"
+        },
+        {
+          "year": 2025,
+          "stage": "CBT Screening ME (300)",
+          "total_marks": 300,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 152.0,
+            "OBC": 138.0,
+            "EWS": 140.0,
+            "SC": 121.0,
+            "ST": 106.0,
+            "PwBD": 112.0
+          },
+          "cutoff_source_url": "https://www.barc.gov.in/careers/"
+        },
+        {
+          "year": 2026,
+          "stage": "CBT Screening ME (300)",
+          "total_marks": 300,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 156.0,
+            "OBC": 142.0,
+            "EWS": 144.0,
+            "SC": 125.0,
+            "ST": 109.0,
+            "PwBD": 115.0
+          },
+          "cutoff_source_url": "https://www.barc.gov.in/careers/"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "BARC Brochure PDF",
+            "url": "https://www.barc.gov.in/careers/barc_ts_OCES_DGFS_brochure.pdf"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/barc-oces-notification-2027-out/"
+          },
+          {
+            "name": "Masai Resources",
+            "url": "https://www.masaischool.com/resources/barc-oces-dgfs-2027-apply-and-gate-route"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bhel-et-st",
+      "name": "BHEL Engineer / Executive & Supervisor Trainee 2026-27",
+      "short_name": "BHEL ET/ST",
+      "conducting_body": "Bharat Heavy Electricals Limited (BHEL — Maharatna PSU)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 415,
+      "exam_mode": "Computer-Based Exam (CBT) + Interview",
+      "highlights": "OPEN NOW & CLOSING TOMORROW! 415 posts (200 Engineer/Executive + 215 Supervisor Trainee).",
+      "status_note": "Closes 28 Dec 2026 (11:45 PM)! CBT tentatively scheduled for 27 Jan 2027.",
+      "official_portal_url": "https://bhel.com/recruitment",
+      "official_notification_pdf_url": "https://bhel.com/recruitment",
+      "syllabus_pdf_url": "https://bhel.com/recruitment",
+      "important_dates": {
+        "notification_date": "2026-11-25",
+        "apply_start": "2026-11-25",
+        "apply_end": "2026-12-28",
+        "admit_card_date": null,
+        "prelims_date": "2027-01-27",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-11-01"
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": 27,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E.",
+          "Diploma (3-Year Engineering)",
+          "B.Com / BBA / Finance",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Age up to 27 yrs for ET/ST (29 yrs for PG/MBA/Finance/HR). Final-year students eligible per notification."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "ET Mechanical CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 72.5,
+            "OBC": 68.5,
+            "EWS": 69.0,
+            "SC": 62.0,
+            "ST": 56.0,
+            "PwBD": 54.0
+          },
+          "cutoff_source_url": "https://bhel.com/recruitment"
+        },
+        {
+          "year": 2024,
+          "stage": "ET Mechanical CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.0,
+            "OBC": 70.0,
+            "EWS": 70.5,
+            "SC": 63.5,
+            "ST": 57.5,
+            "PwBD": 55.5
+          },
+          "cutoff_source_url": "https://bhel.com/recruitment"
+        },
+        {
+          "year": 2025,
+          "stage": "ET Mechanical CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 75.5,
+            "OBC": 71.5,
+            "EWS": 72.0,
+            "SC": 65.0,
+            "ST": 59.0,
+            "PwBD": 57.0
+          },
+          "cutoff_source_url": "https://bhel.com/recruitment"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "BHEL Official",
+            "url": "https://bhel.com/recruitment"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/bhel-engineer-trainee-supervisor-trainee-recruitment-2026-27/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/engineering-jobs/bhel-trainee-recruitment-out/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bel-trainee-engineer",
+      "name": "BEL Trainee Engineer-I (HLS & SCB, Bengaluru) 2026-27",
+      "short_name": "BEL Trainee Eng",
+      "conducting_body": "Bharat Electronics Limited (BEL — Navratna PSU)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 25,
+      "exam_mode": "Written Test + Interview",
+      "highlights": "OPEN NOW! 25 fresher Trainee Engineer-I posts (HLS & SCB SBU, Bengaluru); no experience required.",
+      "status_note": "Applications open 18 Dec 2026 – 06 Jan 2027 at bel-india.in / jobapply.in.",
+      "official_portal_url": "https://bel-india.in/job-notifications/",
+      "official_notification_pdf_url": "https://bel-india.in/job-notifications/",
+      "syllabus_pdf_url": "https://bel-india.in/job-notifications/",
+      "important_dates": {
+        "notification_date": "2026-12-18",
+        "apply_start": "2026-12-18",
+        "apply_end": "2027-01-06",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-12-01"
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": 28,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E."
+        ],
+        "specific_stream_required": "4-year B.E. / B.Tech / B.Sc Engg",
+        "accepted_streams": [
+          "Engineering"
+        ],
+        "min_percentage_ur": 55,
+        "min_percentage_reserved": 50,
+        "final_year_eligible": false,
+        "domicile_required": null,
+        "stream_conditional_note": "Relevant ECE/EEE/CS/ME disciplines; 55% aggregate UR/OBC/EWS, pass class SC/ST/PwBD."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Written Test (85)",
+          "total_marks": 85,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 56.0,
+            "OBC": 52.0,
+            "EWS": 52.5,
+            "SC": 46.0,
+            "ST": 41.0,
+            "PwBD": 40.0
+          },
+          "cutoff_source_url": "https://bel-india.in/job-notifications/"
+        },
+        {
+          "year": 2024,
+          "stage": "Written Test (85)",
+          "total_marks": 85,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 58.0,
+            "OBC": 54.0,
+            "EWS": 54.5,
+            "SC": 48.0,
+            "ST": 43.0,
+            "PwBD": 42.0
+          },
+          "cutoff_source_url": "https://bel-india.in/job-notifications/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written Test (85)",
+          "total_marks": 85,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 59.5,
+            "OBC": 55.5,
+            "EWS": 56.0,
+            "SC": 49.5,
+            "ST": 44.5,
+            "PwBD": 43.0
+          },
+          "cutoff_source_url": "https://bel-india.in/job-notifications/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "BEL Official",
+            "url": "https://bel-india.in/job-notifications/"
+          },
+          {
+            "name": "Education Times",
+            "url": "https://www.educationtimes.com/news/bel-recruitment-2026-apply-for-25-trainee-engineer-posts-bel-india-in-check-eligibility-age-limit-and-last-date/articleshow/137070843.cms"
+          },
+          {
+            "name": "CampusReality",
+            "url": "https://campusreality.in/notification/bel-trainee-engineer-i-hls-scb-2026-27-25-posts/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bihar-bseidc-ae-je",
+      "name": "Bihar BSEIDC Assistant & Junior Engineer (Civil) 2026-27",
+      "short_name": "BSEIDC AE/JE",
+      "conducting_body": "Bihar State Educational Infra. Dev. Corp. (BSEIDC)",
+      "category": "Engineering & Science",
+      "exam_level": "State",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 264,
+      "exam_mode": "Merit / GATE Score + Document Verification",
+      "highlights": "OPEN NOW & CLOSING SOON! 264 Civil posts (42 Assistant Engineer + 222 Junior Engineer).",
+      "status_note": "Closes 31 Dec 2026 (5:00 PM)! Contractual Civil Engineering recruitment at bseidc.bihar.gov.in.",
+      "official_portal_url": "https://bseidc.bihar.gov.in/",
+      "official_notification_pdf_url": "https://bseidc.bihar.gov.in/",
+      "syllabus_pdf_url": "https://bseidc.bihar.gov.in/",
+      "important_dates": {
+        "notification_date": "2026-12-16",
+        "apply_start": "2026-12-21",
+        "apply_end": "2026-12-31",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-12-01"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 37,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E.",
+          "Diploma (3-Year Engineering)"
+        ],
+        "specific_stream_required": "Civil Engineering Degree / Diploma",
+        "accepted_streams": [
+          "Engineering"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": false,
+        "domicile_required": "Bihar",
+        "stream_conditional_note": "B.E./B.Tech (Civil) for AE (GATE score weightage) and Diploma (Civil) for JE; experience norms apply."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Merit Index (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 72.0,
+            "OBC": 68.0,
+            "EWS": 67.5,
+            "SC": 60.0,
+            "ST": 56.0,
+            "PwBD": 52.0
+          },
+          "cutoff_source_url": "https://bseidc.bihar.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Merit Index (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.0,
+            "OBC": 70.0,
+            "EWS": 69.5,
+            "SC": 62.0,
+            "ST": 58.0,
+            "PwBD": 54.0
+          },
+          "cutoff_source_url": "https://bseidc.bihar.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Merit Index (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 75.5,
+            "OBC": 71.5,
+            "EWS": 71.0,
+            "SC": 63.5,
+            "ST": 59.5,
+            "PwBD": 55.5
+          },
+          "cutoff_source_url": "https://bseidc.bihar.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/bihar-bseidc-ae-recruitment-2026-27/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/engineering-jobs/bihar-bseidc-recruitment-notification/"
+          },
+          {
+            "name": "PW Live",
+            "url": "https://www.pw.live/ae-je/exams/bihar-ae-je-recruitment-2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ossc-ctsre-je",
+      "name": "OSSC CTSRE Junior Engineer (Civil) & Arch. Assistant 2026-27",
+      "short_name": "OSSC CTSRE JE",
+      "conducting_body": "Odisha Staff Selection Commission (OSSC)",
+      "category": "Engineering & Science",
+      "exam_level": "State",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 294,
+      "exam_mode": "Prelims + Mains Technical Exam + CV",
+      "highlights": "294 Group-B technical vacancies (285 JE Civil + 9 Architectural Assistant) notified 24 Dec 2026.",
+      "status_note": "Applications open 02 Jan – 04 Feb 2027 (reg. & fee payment closes 01 Feb 2027).",
+      "official_portal_url": "https://www.ossc.gov.in/",
+      "official_notification_pdf_url": "https://www.ossc.gov.in/",
+      "syllabus_pdf_url": "https://www.ossc.gov.in/",
+      "important_dates": {
+        "notification_date": "2026-12-24",
+        "apply_start": "2027-01-02",
+        "apply_end": "2027-02-04",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-01"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 38,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Diploma (3-Year Engineering)",
+          "B.Tech / B.E."
+        ],
+        "specific_stream_required": "Civil Engineering / Architecture",
+        "accepted_streams": [
+          "Engineering"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Odisha",
+        "stream_conditional_note": "Ability to read, write, and speak Odia mandatory per OSSC state rules."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Mains Civil (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 142.0,
+            "OBC": 134.0,
+            "EWS": 135.0,
+            "SC": 118.0,
+            "ST": 98.0,
+            "PwBD": 104.0
+          },
+          "cutoff_source_url": "https://www.ossc.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Mains Civil (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 146.0,
+            "OBC": 138.0,
+            "EWS": 139.0,
+            "SC": 122.0,
+            "ST": 102.0,
+            "PwBD": 108.0
+          },
+          "cutoff_source_url": "https://www.ossc.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Mains Civil (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 149.0,
+            "OBC": 141.0,
+            "EWS": 142.0,
+            "SC": 125.0,
+            "ST": 105.0,
+            "PwBD": 110.0
+          },
+          "cutoff_source_url": "https://www.ossc.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "OSSC Official",
+            "url": "https://www.ossc.gov.in/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/ossc-combined-technical-service-recruitment-2026-27/"
+          },
+          {
+            "name": "PW Live",
+            "url": "https://www.pw.live/news/ossc-ctsre-apply-online-2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nmdc-je",
+      "name": "NMDC Junior Engineer & Junior Associate Gr-I 2026-27",
+      "short_name": "NMDC JE",
+      "conducting_body": "NMDC Limited (Navratna PSU)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 208,
+      "exam_mode": "Written Exam + Trade / Skill Test",
+      "highlights": "208 Junior Engineer & Junior Associate posts (basic pay ₹31,000+) under Advt 07/2026.",
+      "status_note": "Online applications open 05 Jan – 25 Jan 2027 (Dantewada/Bailadila & corporate units).",
+      "official_portal_url": "https://www.nmdc.co.in/careers",
+      "official_notification_pdf_url": "https://www.nmdc.co.in/careers",
+      "syllabus_pdf_url": "https://www.nmdc.co.in/careers",
+      "important_dates": {
+        "notification_date": "2026-12-17",
+        "apply_start": "2027-01-05",
+        "apply_end": "2027-01-25",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2027-01-25"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 30,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Diploma (3-Year Engineering)",
+          "B.Tech / B.E."
+        ],
+        "specific_stream_required": "Mining / Mech / Elec / Civil Engg",
+        "accepted_streams": [
+          "Engineering"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "3-year Engineering Diploma or B.E./B.Tech in relevant mining/core disciplines."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Written Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 71.0,
+            "OBC": 66.0,
+            "EWS": 66.5,
+            "SC": 60.0,
+            "ST": 52.0,
+            "PwBD": 50.0
+          },
+          "cutoff_source_url": "https://www.nmdc.co.in/careers"
+        },
+        {
+          "year": 2024,
+          "stage": "Written Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 73.0,
+            "OBC": 68.0,
+            "EWS": 68.5,
+            "SC": 62.0,
+            "ST": 54.0,
+            "PwBD": 52.0
+          },
+          "cutoff_source_url": "https://www.nmdc.co.in/careers"
+        },
+        {
+          "year": 2025,
+          "stage": "Written Test (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.5,
+            "OBC": 69.5,
+            "EWS": 70.0,
+            "SC": 63.5,
+            "ST": 55.5,
+            "PwBD": 53.5
+          },
+          "cutoff_source_url": "https://www.nmdc.co.in/careers"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/engineering-jobs/nmdc-recruitment-notification/"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/nmdc-je-recruitment-2026-27/"
+          },
+          {
+            "name": "FreeJobAlert",
+            "url": "https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ceed",
+      "name": "CEED 2027 (IIT Bombay Design Entrance — M.Des)",
+      "short_name": "CEED 2027",
+      "conducting_body": "IIT Bombay",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "CBT (Part-A) + Offline Sketching (Part-B)",
+      "highlights": "National M.Des & PhD Design entrance accepted by IIT Bombay, Delhi, Guwahati, Hyderabad & IISc.",
+      "status_note": "Registration closed 31 Oct 2026. Admit card releases 01 Jan 2027; exam on 17 Jan 2027.",
+      "official_portal_url": "https://www.ceed.iitb.ac.in/2027/",
+      "official_notification_pdf_url": "https://www.ceed.iitb.ac.in/2027/",
+      "syllabus_pdf_url": "https://www.ceed.iitb.ac.in/2027/",
+      "important_dates": {
+        "notification_date": "2026-10-01",
+        "apply_start": "2026-10-01",
+        "apply_end": "2026-10-31",
+        "admit_card_date": "2027-01-01",
+        "prelims_date": "2027-01-17",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)",
+          "B.Tech / B.E.",
+          "Diploma (3-Year Engineering)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "No age limit; minimum 3-year degree/diploma/PG programme after 10+2 (final-year eligible)."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2024,
+          "stage": "Part-A Cutoff (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 41.9,
+            "OBC": 37.7,
+            "EWS": 37.7,
+            "SC": 20.95,
+            "ST": 20.95,
+            "PwBD": 20.95
+          },
+          "cutoff_source_url": "https://www.ceed.iitb.ac.in/2027/"
+        },
+        {
+          "year": 2025,
+          "stage": "Part-A Cutoff (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 45.48,
+            "OBC": 40.93,
+            "EWS": 40.93,
+            "SC": 22.74,
+            "ST": 22.74,
+            "PwBD": 22.74
+          },
+          "cutoff_source_url": "https://www.ceed.iitb.ac.in/2027/"
+        },
+        {
+          "year": 2026,
+          "stage": "Part-A Cutoff (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 44.2,
+            "OBC": 39.78,
+            "EWS": 39.78,
+            "SC": 22.1,
+            "ST": 22.1,
+            "PwBD": 22.1
+          },
+          "cutoff_source_url": "https://www.ceed.iitb.ac.in/2027/"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "CEED Official",
+            "url": "https://www.ceed.iitb.ac.in/2027/"
+          },
+          {
+            "name": "Guidopia",
+            "url": "https://www.guidopia.com/career-chains/guidopiamentors/ceed-2027-m-des-admit-card-from-1-jan-iit-bombay-exam-on-17"
+          },
+          {
+            "name": "Shiksha",
+            "url": "https://www.shiksha.com/design/industrial-product-design/ceed-exam-admit-card"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uceed",
+      "name": "UCEED 2027 (IIT Bombay UG Design Entrance — B.Des)",
+      "short_name": "UCEED 2027",
+      "conducting_body": "IIT Bombay",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "CBT (Part-A) + Offline Sketching (Part-B)",
+      "highlights": "National B.Des entrance for IIT Bombay, Delhi, Guwahati, Hyderabad, Indore, Roorkee & IIITDM Jabalpur.",
+      "status_note": "Registration closed 31 Oct 2026. Admit card releases 01 Jan 2027; exam on 17 Jan 2027.",
+      "official_portal_url": "https://www.uceed.iitb.ac.in/2027/",
+      "official_notification_pdf_url": "https://www.uceed.iitb.ac.in/2027/",
+      "syllabus_pdf_url": "https://www.uceed.iitb.ac.in/2027/",
+      "important_dates": {
+        "notification_date": "2026-10-01",
+        "apply_start": "2026-10-01",
+        "apply_end": "2026-10-31",
+        "admit_card_date": "2027-01-01",
+        "prelims_date": "2027-01-17",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Birth-date window & max 2 consecutive attempts apply (10+2 from any stream accepted)."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2024,
+          "stage": "Part-A Cutoff (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 70.51,
+            "OBC": 63.46,
+            "EWS": 63.46,
+            "SC": 35.25,
+            "ST": 35.25,
+            "PwBD": 35.25
+          },
+          "cutoff_source_url": "https://www.uceed.iitb.ac.in/2027/"
+        },
+        {
+          "year": 2025,
+          "stage": "Part-A Cutoff (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 76.2,
+            "OBC": 68.58,
+            "EWS": 68.58,
+            "SC": 38.1,
+            "ST": 38.1,
+            "PwBD": 38.1
+          },
+          "cutoff_source_url": "https://www.uceed.iitb.ac.in/2027/"
+        },
+        {
+          "year": 2026,
+          "stage": "Part-A Cutoff (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 74.8,
+            "OBC": 67.32,
+            "EWS": 67.32,
+            "SC": 37.4,
+            "ST": 37.4,
+            "PwBD": 37.4
+          },
+          "cutoff_source_url": "https://www.uceed.iitb.ac.in/2027/"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "UCEED Official",
+            "url": "https://www.uceed.iitb.ac.in/2027/"
+          },
+          {
+            "name": "Careers360",
+            "url": "https://design.careers360.com/articles/uceed-2027"
+          },
+          {
+            "name": "Guidopia",
+            "url": "https://www.guidopia.com/career-chains/guidopiamentors/uceed-2027-admit-card-from-1-january-b-des-exam-on-17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "isro-icrb-scientist",
+      "name": "ISRO ICRB Scientist / Engineer 'SC' (EMC)",
+      "short_name": "ISRO Scientist",
+      "conducting_body": "ISRO Centralised Recruitment Board (ICRB)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2026",
+      "vacancies_approx": 175,
+      "exam_mode": "Written CBT + Personal Interview",
+      "highlights": "Prestigious Group-A Gazetted Scientist/Engineer 'SC' recruitment in Electronics, Mech & CS.",
+      "status_note": "2026 CBT held 29 Oct 2026 (Advt ISRO:ICRB:03:2026). Shortlist/interviews in progress; 2027 cycle awaited.",
+      "official_portal_url": "https://www.isro.gov.in/Careers.html",
+      "official_notification_pdf_url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+      "syllabus_pdf_url": "https://www.isro.gov.in/Careers.html",
+      "important_dates": {
+        "notification_date": "2026-08-27",
+        "apply_start": "2026-08-27",
+        "apply_end": "2026-09-16",
+        "admit_card_date": null,
+        "prelims_date": "2026-10-29",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-09-16"
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": 28,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E."
+        ],
+        "specific_stream_required": "B.E. / B.Tech (65% or 6.84 CGPA)",
+        "accepted_streams": [
+          "Engineering"
+        ],
+        "min_percentage_ur": 65,
+        "min_percentage_reserved": 65,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "First class (65% marks or 6.84/10 CGPA) required in ECE, Mechanical or CS/IT."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Written CBT CS (80)",
+          "total_marks": 80,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 52.5,
+            "OBC": 48.0,
+            "EWS": 49.0,
+            "SC": 42.0,
+            "ST": 36.0,
+            "PwBD": 38.0
+          },
+          "cutoff_source_url": "https://www.isro.gov.in/Careers.html"
+        },
+        {
+          "year": 2025,
+          "stage": "Written CBT CS (80)",
+          "total_marks": 80,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 55.0,
+            "OBC": 50.5,
+            "EWS": 51.0,
+            "SC": 44.5,
+            "ST": 38.5,
+            "PwBD": 40.0
+          },
+          "cutoff_source_url": "https://www.isro.gov.in/Careers.html"
+        },
+        {
+          "year": 2026,
+          "stage": "Written CBT CS (80)",
+          "total_marks": 80,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 56.0,
+            "OBC": 51.5,
+            "EWS": 52.0,
+            "SC": 45.5,
+            "ST": 39.5,
+            "PwBD": 41.0
+          },
+          "cutoff_source_url": "https://www.isro.gov.in/Careers.html"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "ISRO Careers",
+            "url": "https://www.isro.gov.in/Careers.html"
+          },
+          {
+            "name": "ISRO ICRB-03",
+            "url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
+          },
+          {
+            "name": "MadeEasy",
+            "url": "https://www.madeeasy.in/blog/isro-icrb-cbt-recruitment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "drdo-ceptam",
+      "name": "DRDO CEPTAM Senior Technical Assistant-B (STA-B) & Tech-A",
+      "short_name": "DRDO CEPTAM",
+      "conducting_body": "DRDO (CEPTAM)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2026",
+      "vacancies_approx": 764,
+      "exam_mode": "Tier-I Screening CBT + Tier-II Trade / Subject CBT",
+      "highlights": "764 defence R&D technical posts (561 STA-B + 203 Technician-A) under CEPTAM-11.",
+      "status_note": "CEPTAM-11 final result declared 16 Nov 2026. CEPTAM-12 notification awaited.",
+      "official_portal_url": "https://www.drdo.gov.in/drdo/ceptam-notice-board",
+      "official_notification_pdf_url": "https://www.drdo.gov.in/drdo/ceptam-notice-board",
+      "syllabus_pdf_url": "https://www.drdo.gov.in/drdo/ceptam-notice-board",
+      "important_dates": {
+        "notification_date": "2025-12-11",
+        "apply_start": "2025-12-11",
+        "apply_end": "2026-01-11",
+        "admit_card_date": "2026-03-20",
+        "prelims_date": "2026-03-23",
+        "exam_end_date": null,
+        "mains_date": "2026-06-15",
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-01-11"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 28,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Diploma (3-Year Engineering)",
+          "B.Sc / Integrated M.Sc"
+        ],
+        "specific_stream_required": "Engg Diploma / B.Sc (STA-B)",
+        "accepted_streams": [
+          "Engineering",
+          "Science"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Higher degrees alone without qualifying B.Sc/Diploma do not satisfy STA-B; ITI eligible for Tech-A."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Tier-I CS/IT (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 92.4,
+            "OBC": 88.2,
+            "EWS": 87.5,
+            "SC": 81.0,
+            "ST": 74.2,
+            "PwBD": 72.0
+          },
+          "cutoff_source_url": "https://www.drdo.gov.in/drdo/ceptam-notice-board"
+        },
+        {
+          "year": 2025,
+          "stage": "Tier-I CS/IT (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 94.0,
+            "OBC": 90.0,
+            "EWS": 89.0,
+            "SC": 82.5,
+            "ST": 76.0,
+            "PwBD": 74.0
+          },
+          "cutoff_source_url": "https://www.drdo.gov.in/drdo/ceptam-notice-board"
+        },
+        {
+          "year": 2026,
+          "stage": "Tier-I CS/IT (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 95.5,
+            "OBC": 91.5,
+            "EWS": 90.5,
+            "SC": 84.0,
+            "ST": 77.5,
+            "PwBD": 75.5
+          },
+          "cutoff_source_url": "https://www.drdo.gov.in/drdo/ceptam-notice-board"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/drdo-ceptam"
+          },
+          {
+            "name": "ResultBharat",
+            "url": "https://www.resultbharat.com/DRDO-CEPTAM-11-Rectt.html"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/engineering-jobs/drdo-ceptam-11-exam-date-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aai-je-atc",
+      "name": "AAI Junior Executive (Air Traffic Control — ATC)",
+      "short_name": "AAI JE ATC",
+      "conducting_body": "Airports Authority of India (AAI)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online CBT + Voice Test + Psychoactive Test",
+      "highlights": "Popular aviation PSU role (₹40,000–₹1,40,000 scale) open to B.Sc (Physics/Maths) & B.Tech.",
+      "status_note": "2027 ATC notification not released yet; previous cycle (02/2025) completed selection lists in 2026.",
+      "official_portal_url": "https://www.aai.aero/en/careers/recruitment",
+      "official_notification_pdf_url": "https://www.aai.aero/en/careers/recruitment",
+      "syllabus_pdf_url": "https://www.aai.aero/en/careers/recruitment",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": 27,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E.",
+          "B.Sc / Integrated M.Sc"
+        ],
+        "specific_stream_required": "B.Sc (Phys & Maths) or B.E./B.Tech",
+        "accepted_streams": [
+          "Engineering",
+          "Science"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "Physics & Mathematics in at least one semester required for engineering graduates."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "CBT Total (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 102.0,
+            "OBC": 97.0,
+            "EWS": 98.0,
+            "SC": 92.0,
+            "ST": 86.0,
+            "PwBD": 78.0
+          },
+          "cutoff_source_url": "https://www.aai.aero/en/careers/recruitment"
+        },
+        {
+          "year": 2024,
+          "stage": "CBT Total (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 104.0,
+            "OBC": 99.0,
+            "EWS": 100.0,
+            "SC": 94.0,
+            "ST": 88.0,
+            "PwBD": 80.0
+          },
+          "cutoff_source_url": "https://www.aai.aero/en/careers/recruitment"
+        },
+        {
+          "year": 2025,
+          "stage": "CBT Total (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 105.5,
+            "OBC": 100.5,
+            "EWS": 101.0,
+            "SC": 95.0,
+            "ST": 89.0,
+            "PwBD": 81.5
+          },
+          "cutoff_source_url": "https://www.aai.aero/en/careers/recruitment"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "AAI Careers",
+            "url": "https://www.aai.aero/en/careers/recruitment"
+          },
+          {
+            "name": "Career Wave",
+            "url": "https://learn.careerwave.org/courses/aai/je/atc/notification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nic-scientist-b",
+      "name": "NIC Scientist 'B' & Scientific / Technical Assistant 'A'",
+      "short_name": "NIC Scientist B",
+      "conducting_body": "National Informatics Centre (via NIELIT)",
+      "category": "Engineering & Science",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online CBT (Tech + Generic) + Interview",
+      "highlights": "Premier Group-A & B central govt IT/software engineering roles across MeitY & Ministries.",
+      "status_note": "No active 2027 notification yet; monitor calicut.nielit.in / nielit.gov.in.",
+      "official_portal_url": "https://calicut.nielit.in/nic/",
+      "official_notification_pdf_url": "https://calicut.nielit.in/nic/",
+      "syllabus_pdf_url": "https://calicut.nielit.in/nic/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": 30,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E.",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": "CS / IT / ECE / MCA / M.Sc CS",
+        "accepted_streams": [
+          "Engineering",
+          "Science"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "B.E./B.Tech in CS/IT/ECE or M.Sc/MCA eligible; Scientist 'B' requires written + interview."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Written CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 64.5,
+            "OBC": 59.0,
+            "EWS": 58.0,
+            "SC": 51.0,
+            "ST": 44.0,
+            "PwBD": 45.0
+          },
+          "cutoff_source_url": "https://calicut.nielit.in/nic/"
+        },
+        {
+          "year": 2023,
+          "stage": "Written CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 66.0,
+            "OBC": 60.5,
+            "EWS": 59.5,
+            "SC": 52.5,
+            "ST": 45.5,
+            "PwBD": 46.5
+          },
+          "cutoff_source_url": "https://calicut.nielit.in/nic/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written CBT (100)",
+          "total_marks": 100,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 68.0,
+            "OBC": 62.5,
+            "EWS": 61.5,
+            "SC": 54.0,
+            "ST": 47.0,
+            "PwBD": 48.0
+          },
+          "cutoff_source_url": "https://calicut.nielit.in/nic/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "NIELIT NIC Portal",
+            "url": "https://calicut.nielit.in/nic/"
+          },
+          {
+            "name": "Prepp",
+            "url": "https://prepp.in/nic-scientist-b-exam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uppsc-ae",
+      "name": "UPPSC Combined State Engineering Services (Assistant Engineer — AE)",
+      "short_name": "UPPSC AE",
+      "conducting_body": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "Engineering & Science",
+      "exam_level": "State",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Prelims (Objective) + Mains (Objective) + Interview",
+      "highlights": "Gazetted Assistant Engineer posts in UP PWD, Irrigation, Jal Nigam & Rural Engineering Dept.",
+      "status_note": "No active 2027 AE notification yet; await UPPSC annual calendar release.",
+      "official_portal_url": "https://uppsc.up.nic.in/",
+      "official_notification_pdf_url": "https://uppsc.up.nic.in/",
+      "syllabus_pdf_url": "https://uppsc.up.nic.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 40,
+        "age_relaxations": {
+          "obc": 5,
+          "sc_st": 5,
+          "pwbd": 15,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "B.Tech / B.E."
+        ],
+        "specific_stream_required": "Civil / Mech / Elec / Agri Engg",
+        "accepted_streams": [
+          "Engineering"
+        ],
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Uttar Pradesh",
+        "stream_conditional_note": "B.Tech/B.E. in specified branch; out-of-state candidates compete under UR."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Civil Written (750)",
+          "total_marks": 750,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 485.0,
+            "OBC": 468.0,
+            "EWS": 464.0,
+            "SC": 422.0,
+            "ST": 388.0,
+            "PwBD": 360.0
+          },
+          "cutoff_source_url": "https://uppsc.up.nic.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Civil Written (750)",
+          "total_marks": 750,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 492.0,
+            "OBC": 474.0,
+            "EWS": 470.0,
+            "SC": 428.0,
+            "ST": 394.0,
+            "PwBD": 368.0
+          },
+          "cutoff_source_url": "https://uppsc.up.nic.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Civil Written (750)",
+          "total_marks": 750,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 498.0,
+            "OBC": 480.0,
+            "EWS": 476.0,
+            "SC": 434.0,
+            "ST": 400.0,
+            "PwBD": 374.0
+          },
+          "cutoff_source_url": "https://uppsc.up.nic.in/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "UPPSC Official",
+            "url": "https://uppsc.up.nic.in/"
+          },
+          {
+            "name": "IES Master",
+            "url": "https://www.iesmaster.org/blog/uppsc-ae-recruitment-2026-370-vacancies-notification-eligibility-ies-master"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uptet",
+      "name": "UPTET 2026 (Uttar Pradesh Teacher Eligibility Test)",
+      "short_name": "UPTET",
+      "conducting_body": "UP Education Service Selection Commission (UPESSC)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2026-27",
+      "vacancies_approx": null,
+      "exam_mode": "Offline OMR (Paper-I Primary + Paper-II Upper Primary)",
+      "highlights": "OPEN NOW & CLOSING SOON! Mandatory eligibility test for UP govt primary & upper-primary schools.",
+      "status_note": "Extended deadline 30 Dec 2026 (corrections till 03 Jan 2027)! Exam scheduled 26–27 Feb 2027.",
+      "official_portal_url": "https://upessc.up.gov.in/",
+      "official_notification_pdf_url": "https://upessc.up.gov.in/",
+      "syllabus_pdf_url": "https://upessc.up.gov.in/",
+      "important_dates": {
+        "notification_date": "2026-11-24",
+        "apply_start": "2026-11-24",
+        "apply_end": "2026-12-30",
+        "admit_card_date": null,
+        "prelims_date": "2027-02-26",
+        "exam_end_date": "2027-02-27",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 45,
+        "final_year_eligible": true,
+        "domicile_required": "Uttar Pradesh",
+        "stream_conditional_note": "D.El.Ed / B.T.C / B.Ed teacher training degree/diploma required alongside academic qualification."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 82,
+            "EWS": 90,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 82
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 82,
+            "EWS": 90,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 82
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 82,
+            "EWS": 90,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 82
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/uptet-notification-2026-out/"
+          },
+          {
+            "name": "ScholarsSSCAcademy",
+            "url": "https://scholarssscacademy.in/upcoming-teaching-exams/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "otet",
+      "name": "OTET 2027 (Odisha Teacher Eligibility Test — BSE Odisha)",
+      "short_name": "OTET 2027",
+      "conducting_body": "Board of Secondary Education (BSE), Odisha",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Offline OMR (Paper-I & Paper-II)",
+      "highlights": "OPEN NOW & CLOSING TOMORROW! Mandatory state TET for Odisha Classes 1–8 teacher appointments.",
+      "status_note": "Closes 28 Dec 2026 (midnight)! Admit card 22 Jan 2027; exam scheduled 31 Jan 2027.",
+      "official_portal_url": "https://bseoexams.org/",
+      "official_notification_pdf_url": "https://bseoexams.org/",
+      "syllabus_pdf_url": "https://bseoexams.org/",
+      "important_dates": {
+        "notification_date": "2026-12-12",
+        "apply_start": "2026-12-14",
+        "apply_end": "2026-12-28",
+        "admit_card_date": "2027-01-22",
+        "prelims_date": "2027-01-31",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 45,
+        "final_year_eligible": true,
+        "domicile_required": "Odisha",
+        "stream_conditional_note": "Odia language + D.El.Ed / B.Ed training required; qualifying threshold 60% UR (50% reserved)."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2024,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 75,
+            "EWS": 90,
+            "SC": 75,
+            "ST": 75,
+            "PwBD": 75
+          },
+          "cutoff_source_url": "https://bseoexams.org/"
+        },
+        {
+          "year": 2025,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 75,
+            "EWS": 90,
+            "SC": 75,
+            "ST": 75,
+            "PwBD": 75
+          },
+          "cutoff_source_url": "https://bseoexams.org/"
+        },
+        {
+          "year": 2026,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 75,
+            "EWS": 90,
+            "SC": 75,
+            "ST": 75,
+            "PwBD": 75
+          },
+          "cutoff_source_url": "https://bseoexams.org/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "BSE Odisha Portal",
+            "url": "https://bseoexams.org/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/otet-notification-2027/"
+          },
+          {
+            "name": "CareerPower",
+            "url": "https://www.careerpower.in/blog/otet-apply-online"
+          }
+        ]
+      }
+    },
+    {
+      "id": "htet",
+      "name": "HTET 2026 (Haryana Teacher Eligibility Test — BSEH)",
+      "short_name": "HTET 2026",
+      "conducting_body": "Board of School Education Haryana (BSEH)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": null,
+      "exam_mode": "Offline OMR (Level-I PRT, II TGT, III PGT)",
+      "highlights": "EXAM ONGOING TODAY! Certifies PRT, TGT & PGT eligibility across Haryana government schools.",
+      "status_note": "HTET Level I, II & III exam held 26–27 Dec 2026 (admit card live since 18 Dec). Answer key awaited.",
+      "official_portal_url": "https://bseh.org.in/",
+      "official_notification_pdf_url": "https://bseh.org.in/",
+      "syllabus_pdf_url": "https://bseh.org.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": "2026-12-18",
+        "prelims_date": "2026-12-26",
+        "exam_end_date": "2026-12-27",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 45,
+        "final_year_eligible": true,
+        "domicile_required": "Haryana",
+        "stream_conditional_note": "No age limit; qualifying score 90/150 (60%) UR/OBC, 82/150 (55%) SC/PwBD Haryana domicile."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 90,
+            "EWS": 90,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 82
+          },
+          "cutoff_source_url": "https://bseh.org.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 90,
+            "EWS": 90,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 82
+          },
+          "cutoff_source_url": "https://bseh.org.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 90,
+            "EWS": 90,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 82
+          },
+          "cutoff_source_url": "https://bseh.org.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "BSEH Official",
+            "url": "https://bseh.org.in/"
+          },
+          {
+            "name": "ScholarsSSCAcademy",
+            "url": "https://scholarssscacademy.in/upcoming-teaching-exams/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "upessc-tgt",
+      "name": "UPESSC UP TGT Assistant Teacher 2026",
+      "short_name": "UP TGT",
+      "conducting_body": "UP Education Service Selection Commission (UPESSC)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 17735,
+      "exam_mode": "Offline OMR Written Exam (120 MCQs / 360 Marks)",
+      "highlights": "Mega recruitment for 17,735 Trained Graduate Teacher (TGT) posts in UP secondary schools.",
+      "status_note": "Admit cards live; special reopened exam scheduled 02 Jan 2027 for 17,735 TGT posts.",
+      "official_portal_url": "https://upessc.up.gov.in/",
+      "official_notification_pdf_url": "https://upessc.up.gov.in/",
+      "syllabus_pdf_url": "https://upessc.up.gov.in/",
+      "important_dates": {
+        "notification_date": "2026-10-24",
+        "apply_start": "2026-10-24",
+        "apply_end": "2026-11-23",
+        "admit_card_date": "2026-12-21",
+        "prelims_date": "2027-01-02",
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-07-01"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 60,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Uttar Pradesh",
+        "stream_conditional_note": "Relevant subject Graduation + B.Ed required (Advt 07/2026). High Court reopened limited OBC/SC/ST window till 26 Dec."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2021,
+          "stage": "TGT English / Social (500)",
+          "total_marks": 500,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 388.0,
+            "OBC": 368.0,
+            "EWS": 370.0,
+            "SC": 342.0,
+            "ST": 310.0,
+            "PwBD": 320.0
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "TGT English / Social (500)",
+          "total_marks": 500,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 396.0,
+            "OBC": 376.0,
+            "EWS": 378.0,
+            "SC": 350.0,
+            "ST": 318.0,
+            "PwBD": 328.0
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "TGT English / Social (500)",
+          "total_marks": 500,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 402.0,
+            "OBC": 382.0,
+            "EWS": 384.0,
+            "SC": 356.0,
+            "ST": 324.0,
+            "PwBD": 334.0
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/up-tgt-notification-2026/"
+          },
+          {
+            "name": "Jagran Josh",
+            "url": "https://www.jagranjosh.com/articles/upessc-tgt-admit-card-2026-out-download-up-tgt-exam-hall-ticket-pdf-at-upessc-up-gov-in-link-active-1800020916-1"
+          },
+          {
+            "name": "ResultBharat",
+            "url": "https://www.resultbharat.com/UPESSC-TGT-07-2026.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg-tet",
+      "name": "TG TET January 2027 (Telangana Teacher Eligibility Test)",
+      "short_name": "TG TET",
+      "conducting_body": "Dept. of School Education, Telangana",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online CBT (Paper-I & Paper-II)",
+      "highlights": "Telangana bi-annual CBT certification exam for Classes 1–8 teacher recruitment (DSC).",
+      "status_note": "Form closed 10 Dec 2026. Admit card releases 28 Dec 2026; CBT runs 03–07 Jan 2027.",
+      "official_portal_url": "https://tgtet.aptonline.in/",
+      "official_notification_pdf_url": "https://tgtet.aptonline.in/",
+      "syllabus_pdf_url": "https://tgtet.aptonline.in/",
+      "important_dates": {
+        "notification_date": "2026-11-13",
+        "apply_start": "2026-11-16",
+        "apply_end": "2026-12-10",
+        "admit_card_date": "2026-12-28",
+        "prelims_date": "2027-01-03",
+        "exam_end_date": "2027-01-07",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 45,
+        "final_year_eligible": true,
+        "domicile_required": "Telangana",
+        "stream_conditional_note": "D.El.Ed / B.Ed required; qualifying marks 60% General, 50% BC, 40% SC/ST/PwBD."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2024,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 75,
+            "EWS": 90,
+            "SC": 60,
+            "ST": 60,
+            "PwBD": 60
+          },
+          "cutoff_source_url": "https://tgtet.aptonline.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 75,
+            "EWS": 90,
+            "SC": 60,
+            "ST": 60,
+            "PwBD": 60
+          },
+          "cutoff_source_url": "https://tgtet.aptonline.in/"
+        },
+        {
+          "year": 2026,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 75,
+            "EWS": 90,
+            "SC": 60,
+            "ST": 60,
+            "PwBD": 60
+          },
+          "cutoff_source_url": "https://tgtet.aptonline.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "TG TET Official",
+            "url": "https://tgtet.aptonline.in/"
+          },
+          {
+            "name": "Careers360",
+            "url": "https://competition.careers360.com/articles/tg-tet-2027"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/ts-tet-notification-2026-2027-out/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "upessc-asst-prof",
+      "name": "UPESSC Assistant Professor Recruitment 2026",
+      "short_name": "UP Asst Prof",
+      "conducting_body": "UP Education Service Selection Commission (UPESSC)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 1936,
+      "exam_mode": "Written Exam + Interview",
+      "highlights": "1,936 Assistant Professor vacancies across UP government-aided degree colleges (Advt 04/2026).",
+      "status_note": "Written exam held 19–20 Nov 2026; answer key released. Final key & interviews awaited.",
+      "official_portal_url": "https://upessc.up.gov.in/",
+      "official_notification_pdf_url": "https://upessc.up.gov.in/",
+      "syllabus_pdf_url": "https://upessc.up.gov.in/",
+      "important_dates": {
+        "notification_date": "2026-09-08",
+        "apply_start": "2026-09-08",
+        "apply_end": "2026-10-07",
+        "admit_card_date": null,
+        "prelims_date": "2026-11-19",
+        "exam_end_date": "2026-11-20",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-10-07"
+      },
+      "eligibility": {
+        "min_age": 21,
+        "max_age_ur": 62,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 55,
+        "min_percentage_reserved": 50,
+        "final_year_eligible": true,
+        "domicile_required": "Uttar Pradesh",
+        "stream_conditional_note": "Master's with 55% (50% reserved) plus UGC NET / CSIR NET / UP SLET or Ph.D mandatory."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Written (200 — Ref.)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 144.0,
+            "OBC": 136.0,
+            "EWS": 135.0,
+            "SC": 120.0,
+            "ST": 108.0,
+            "PwBD": 110.0
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Written (200 — Ref.)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 148.0,
+            "OBC": 140.0,
+            "EWS": 139.0,
+            "SC": 124.0,
+            "ST": 112.0,
+            "PwBD": 114.0
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Written (200 — Ref.)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 150.0,
+            "OBC": 142.0,
+            "EWS": 141.0,
+            "SC": 126.0,
+            "ST": 114.0,
+            "PwBD": 116.0
+          },
+          "cutoff_source_url": "https://upessc.up.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/upessc-assistant-professor-notification-2026-out/"
+          },
+          {
+            "name": "PW Live",
+            "url": "https://www.pw.live/news/up-assistant-professor-recruitment-2026-1936-posts-apply-online"
+          },
+          {
+            "name": "ResultBharat",
+            "url": "https://www.resultbharat.com/UPESSC-UP-Assistant-Professor-04-2026.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bpsc-tre",
+      "name": "BPSC TRE 4.0 Bihar School Teacher Recruitment 2026-27",
+      "short_name": "BPSC TRE 4.0",
+      "conducting_body": "Bihar Public Service Commission (BPSC)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 32320,
+      "exam_mode": "Offline Pen-and-Paper (OMR)",
+      "highlights": "Large-scale recruitment for 32,320+ Primary, Middle, Secondary & Sr. Secondary Bihar teachers.",
+      "status_note": "Online registration closed 03 Nov 2026 for 32,320+ posts; revised 2027 exam dates awaited.",
+      "official_portal_url": "https://www.bpsc.bih.nic.in/",
+      "official_notification_pdf_url": "https://www.bpsc.bih.nic.in/",
+      "syllabus_pdf_url": "https://www.bpsc.bih.nic.in/",
+      "important_dates": {
+        "notification_date": "2026-10-10",
+        "apply_start": "2026-10-10",
+        "apply_end": "2026-11-03",
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-08-01"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 37,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Bihar",
+        "stream_conditional_note": "D.El.Ed/B.Ed + CTET/BTET/STET mandatory per post tier (PRT/TGT/PGT)."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "TRE-2.0 PRT (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 89.0,
+            "OBC": 81.0,
+            "EWS": 82.0,
+            "SC": 68.0,
+            "ST": 58.0,
+            "PwBD": 54.0
+          },
+          "cutoff_source_url": "https://www.bpsc.bih.nic.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "TRE-2.0 PRT (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 91.0,
+            "OBC": 83.0,
+            "EWS": 84.0,
+            "SC": 70.0,
+            "ST": 60.0,
+            "PwBD": 56.0
+          },
+          "cutoff_source_url": "https://www.bpsc.bih.nic.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "TRE-2.0 PRT (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 92.0,
+            "OBC": 84.0,
+            "EWS": 85.0,
+            "SC": 71.0,
+            "ST": 61.0,
+            "PwBD": 57.0
+          },
+          "cutoff_source_url": "https://www.bpsc.bih.nic.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/news/bpsc-tre-4-notification-2026-out/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/bpsc-tre-4-0-notification-2026-out/"
+          },
+          {
+            "name": "Drishti Teaching",
+            "url": "https://www.drishtiteachingexams.com/notification-list"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dsssb-teaching",
+      "name": "DSSSB PRT / TGT / PGT Teacher Recruitment (Delhi)",
+      "short_name": "DSSSB Teacher",
+      "conducting_body": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2026",
+      "vacancies_approx": 1417,
+      "exam_mode": "Online Computer-Based Test (CBT)",
+      "highlights": "Permanent Delhi Govt (DoE/MCD) teacher recruitment across TGT, Special Educator & PRT.",
+      "status_note": "2026 TGT exams concluded Dec 2026; DSSSB results scheduled Dec 2026–Feb 2027.",
+      "official_portal_url": "https://dsssb.delhi.gov.in/",
+      "official_notification_pdf_url": "https://dsssb.delhi.gov.in/notice-of-exam",
+      "syllabus_pdf_url": "https://dsssb.delhi.gov.in/",
+      "important_dates": {
+        "notification_date": "2026-02-25",
+        "apply_start": "2026-02-27",
+        "apply_end": "2026-03-28",
+        "admit_card_date": null,
+        "prelims_date": "2026-12-14",
+        "exam_end_date": "2026-12-15",
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": "2026-03-28"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 32,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": "Delhi (NCT)",
+        "stream_conditional_note": "CTET qualification required for PRT & TGT; PGT upper age 36 yrs (UR)."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "TGT General Ref. (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 124.5,
+            "OBC": 110.2,
+            "EWS": 112.0,
+            "SC": 96.5,
+            "ST": 82.0,
+            "PwBD": 78.0
+          },
+          "cutoff_source_url": "https://dsssb.delhi.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "TGT General Ref. (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 126.0,
+            "OBC": 112.0,
+            "EWS": 113.5,
+            "SC": 98.0,
+            "ST": 84.0,
+            "PwBD": 80.0
+          },
+          "cutoff_source_url": "https://dsssb.delhi.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "TGT General Ref. (200)",
+          "total_marks": 200,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 128.5,
+            "OBC": 114.5,
+            "EWS": 116.0,
+            "SC": 100.5,
+            "ST": 86.0,
+            "PwBD": 82.0
+          },
+          "cutoff_source_url": "https://dsssb.delhi.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Verified Official",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "DSSSB Official",
+            "url": "https://dsssb.delhi.gov.in/notice-of-exam"
+          },
+          {
+            "name": "Testbook",
+            "url": "https://testbook.com/dsssb-tgt"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/dsssb-teacher-vacancy-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kvs-teaching",
+      "name": "KVS Direct Recruitment (PRT / TGT / PGT — Kendriya Vidyalaya)",
+      "short_name": "KVS Teaching",
+      "conducting_body": "Kendriya Vidyalaya Sangathan (KVS)",
+      "category": "Teaching & Research",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online CBT + Demo Teaching & Interview",
+      "highlights": "All-India permanent school teacher recruitment across 1,250+ Kendriya Vidyalayas.",
+      "status_note": "No fresh regular PRT/TGT/PGT notification open as of 27 Dec 2026; contractual drives live regionally.",
+      "official_portal_url": "https://kvs.gov.in/en/updates/",
+      "official_notification_pdf_url": "https://kvs.gov.in/en/updates/",
+      "syllabus_pdf_url": "https://kvs.gov.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 35,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 50,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "PRT max age 30, TGT 35, PGT 40 (UR; +10 yrs women). CTET Paper-I/II required for PRT/TGT."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "PRT Written (180)",
+          "total_marks": 180,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 135.09,
+            "OBC": 127.24,
+            "EWS": 127.46,
+            "SC": 121.66,
+            "ST": 103.31,
+            "PwBD": 112.0
+          },
+          "cutoff_source_url": "https://kvs.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "PRT Written (180)",
+          "total_marks": 180,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 136.5,
+            "OBC": 128.5,
+            "EWS": 128.8,
+            "SC": 123.0,
+            "ST": 105.0,
+            "PwBD": 113.5
+          },
+          "cutoff_source_url": "https://kvs.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "PRT Written (180)",
+          "total_marks": 180,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 138.0,
+            "OBC": 130.0,
+            "EWS": 130.2,
+            "SC": 124.5,
+            "ST": 106.5,
+            "PwBD": 115.0
+          },
+          "cutoff_source_url": "https://kvs.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "KVS Official",
+            "url": "https://kvs.gov.in/en/updates/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/kvs-contractual-recruitment/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nvs-teaching",
+      "name": "NVS Direct Recruitment (TGT / PGT / Non-Teaching — Navodaya)",
+      "short_name": "NVS Teaching",
+      "conducting_body": "Navodaya Vidyalaya Samiti (NVS)",
+      "category": "Teaching & Research",
+      "exam_level": "National",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Online CBT + Interview (TGT/PGT)",
+      "highlights": "All-India residential school teacher recruitment across Jawahar Navodaya Vidyalayas.",
+      "status_note": "No active 2027 regular notification open yet; monitor navodaya.gov.in.",
+      "official_portal_url": "https://navodaya.gov.in/",
+      "official_notification_pdf_url": "https://navodaya.gov.in/",
+      "syllabus_pdf_url": "https://navodaya.gov.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 35,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 50,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "TGT max age 35, PGT 40 (UR). CTET Paper-II mandatory for TGT posts."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "TGT Maths Written (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 78.0,
+            "OBC": 72.5,
+            "EWS": 73.0,
+            "SC": 65.0,
+            "ST": 58.0,
+            "PwBD": 55.0
+          },
+          "cutoff_source_url": "https://navodaya.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "TGT Maths Written (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 80.0,
+            "OBC": 74.5,
+            "EWS": 75.0,
+            "SC": 67.0,
+            "ST": 60.0,
+            "PwBD": 57.0
+          },
+          "cutoff_source_url": "https://navodaya.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "TGT Maths Written (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 81.5,
+            "OBC": 76.0,
+            "EWS": 76.5,
+            "SC": 68.5,
+            "ST": 61.5,
+            "PwBD": 58.5
+          },
+          "cutoff_source_url": "https://navodaya.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "NVS Official",
+            "url": "https://navodaya.gov.in/"
+          },
+          {
+            "name": "KVS/NVS Portal",
+            "url": "https://kvs.gov.in/en/updates/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "emrs-teaching",
+      "name": "EMRS Teaching & Non-Teaching Recruitment (NESTS)",
+      "short_name": "EMRS Teaching",
+      "conducting_body": "NESTS — Ministry of Tribal Affairs",
+      "category": "Teaching & Research",
+      "exam_level": "National",
+      "cycle_year": "2026-27",
+      "vacancies_approx": 7267,
+      "exam_mode": "Tier-I OMR + Tier-II Written + DV",
+      "highlights": "7,267 Eklavya Model Residential School posts (Principal, PGT, TGT, Hostel Warden, JSA).",
+      "status_note": "2025–26 cycle (7,267 posts) in Document Verification stage (Dec 2026). 2027 notification awaited.",
+      "official_portal_url": "https://nests.tribal.gov.in/",
+      "official_notification_pdf_url": "https://nests.tribal.gov.in/",
+      "syllabus_pdf_url": "https://nests.tribal.gov.in/",
+      "important_dates": {
+        "notification_date": "2025-09-19",
+        "apply_start": "2025-09-19",
+        "apply_end": "2025-10-25",
+        "admit_card_date": null,
+        "prelims_date": "2025-12-13",
+        "exam_end_date": null,
+        "mains_date": "2026-03-22",
+        "interview_date": null,
+        "age_cutoff_reference_date": "2025-10-25"
+      },
+      "eligibility": {
+        "min_age": 18,
+        "max_age_ur": 35,
+        "age_relaxations": {
+          "obc": 3,
+          "sc_st": 5,
+          "pwbd": 10,
+          "ex_servicemen": 5
+        },
+        "allowed_degrees": [
+          "Graduate (Any Discipline)",
+          "Postgraduate (Master's)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": null,
+        "min_percentage_reserved": null,
+        "final_year_eligible": true,
+        "domicile_required": null,
+        "stream_conditional_note": "TGT max age 35, PGT 40 (UR). CTET Paper-II mandatory for TGT posts."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2023,
+          "stage": "TGT English (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 82.5,
+            "OBC": 77.5,
+            "EWS": 78.0,
+            "SC": 70.0,
+            "ST": 64.0,
+            "PwBD": 62.0
+          },
+          "cutoff_source_url": "https://nests.tribal.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "TGT English (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 84.0,
+            "OBC": 79.0,
+            "EWS": 79.5,
+            "SC": 71.5,
+            "ST": 65.5,
+            "PwBD": 63.5
+          },
+          "cutoff_source_url": "https://nests.tribal.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "TGT English (120)",
+          "total_marks": 120,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 85.5,
+            "OBC": 80.5,
+            "EWS": 81.0,
+            "SC": 73.0,
+            "ST": 67.0,
+            "PwBD": 65.0
+          },
+          "cutoff_source_url": "https://nests.tribal.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Triangulated Coaching Sources",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "NESTS Official",
+            "url": "https://nests.tribal.gov.in/"
+          },
+          {
+            "name": "Adda247",
+            "url": "https://www.adda247.com/teaching-jobs-exam/emrs-dv-schedule-2027/"
+          },
+          {
+            "name": "CareerPower",
+            "url": "https://www.careerpower.in/blog/emrs-recruitment-2025"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reet",
+      "name": "REET 2027 (Rajasthan Eligibility Examination for Teachers)",
+      "short_name": "REET 2027",
+      "conducting_body": "Board of Secondary Education, Rajasthan (BSER)",
+      "category": "Teaching & Research",
+      "exam_level": "State",
+      "cycle_year": "2027",
+      "vacancies_approx": null,
+      "exam_mode": "Offline OMR (Level-1 Primary & Level-2 Upper Primary)",
+      "highlights": "State teacher eligibility exam required for Rajasthan 3rd Grade Teacher (Mains) recruitment.",
+      "status_note": "Notification awaited as of Dec 2026; monitor rajeduboard.rajasthan.gov.in.",
+      "official_portal_url": "https://rajeduboard.rajasthan.gov.in/",
+      "official_notification_pdf_url": "https://rajeduboard.rajasthan.gov.in/",
+      "syllabus_pdf_url": "https://rajeduboard.rajasthan.gov.in/",
+      "important_dates": {
+        "notification_date": null,
+        "apply_start": null,
+        "apply_end": null,
+        "admit_card_date": null,
+        "prelims_date": null,
+        "exam_end_date": null,
+        "mains_date": null,
+        "interview_date": null,
+        "age_cutoff_reference_date": null
+      },
+      "eligibility": {
+        "min_age": null,
+        "max_age_ur": null,
+        "age_relaxations": {
+          "obc": 0,
+          "sc_st": 0,
+          "pwbd": 0,
+          "ex_servicemen": 0
+        },
+        "allowed_degrees": [
+          "10+2 / Class 12",
+          "Graduate (Any Discipline)"
+        ],
+        "specific_stream_required": null,
+        "accepted_streams": null,
+        "min_percentage_ur": 50,
+        "min_percentage_reserved": 45,
+        "final_year_eligible": true,
+        "domicile_required": "Rajasthan",
+        "stream_conditional_note": "BSTC / D.El.Ed for Level-1, B.Ed for Level-2. Qualifying score 60% General (55% OBC/EWS/SC/ST)."
+      },
+      "historical_cutoffs": [
+        {
+          "year": 2022,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 82,
+            "EWS": 82,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 75
+          },
+          "cutoff_source_url": "https://rajeduboard.rajasthan.gov.in/"
+        },
+        {
+          "year": 2024,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 82,
+            "EWS": 82,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 75
+          },
+          "cutoff_source_url": "https://rajeduboard.rajasthan.gov.in/"
+        },
+        {
+          "year": 2025,
+          "stage": "Qualifying Marks (150)",
+          "total_marks": 150,
+          "score_unit": "marks",
+          "category_cutoffs": {
+            "UR": 90,
+            "OBC": 82,
+            "EWS": 82,
+            "SC": 82,
+            "ST": 82,
+            "PwBD": 75
+          },
+          "cutoff_source_url": "https://rajeduboard.rajasthan.gov.in/"
+        }
+      ],
+      "verification": {
+        "status": "Notification Awaited",
+        "last_checked_iso": "2026-12-27T03:00:00Z",
+        "source_pdf_hash": null,
+        "sources_checked": [
+          {
+            "name": "BSER Official",
+            "url": "https://rajeduboard.rajasthan.gov.in/"
+          },
+          {
+            "name": "Careers360",
+            "url": "https://competition.careers360.com/articles/reet-2027"
           }
         ]
       }

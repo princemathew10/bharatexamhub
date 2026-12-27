@@ -10,6 +10,7 @@ import {
   getExamStatus,
   getStatusCounts,
 } from '../utils/examStatus.js'
+import { TRACKER_STAGE_MAP } from '../utils/constants.js'
 import {
   DEFAULT_FILTERS,
   parseFiltersFromParams,
@@ -24,7 +25,12 @@ const STATUS_PRIORITY = {
   completed: 4,
 }
 
-export default function TimelinePage({ exams, onOpenCutoffs }) {
+export default function TimelinePage({
+  exams,
+  onOpenCutoffs,
+  trackedMap = {},
+  onToggleTrack,
+}) {
   const [searchParams, setSearchParams] = useSearchParams()
 
   const filters = useMemo(
@@ -132,8 +138,9 @@ export default function TimelinePage({ exams, onOpenCutoffs }) {
             Unified Indian Exam &amp; Cutoff Tracker
           </h1>
           <p className="mt-2.5 text-sm sm:text-[15px] leading-relaxed text-[#4B5563]">
-            Triangulated notifications, application windows, and 3-year category-wise cutoffs across
-            UPSC, SSC, Railways, Banking, Insurance, 20 State PSCs, Defence, Entrance, and Teaching exams.
+            Triangulated notifications and 3-year cutoffs across <strong>{exams.length} exams</strong> in{' '}
+            <strong>12 categories</strong> — UPSC, SSC, Railways, Banking, 21 State PSCs/UTs,
+            Supreme &amp; High Courts, niche Engineering/PSUs, and Teaching/TET exams.
           </p>
           {counts.completed > 0 && (
             <button
@@ -200,9 +207,20 @@ export default function TimelinePage({ exams, onOpenCutoffs }) {
           id="exams-grid"
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"
         >
-          {filteredExams.map((exam) => (
-            <ExamCard key={exam.id} exam={exam} onOpenCutoffs={onOpenCutoffs} />
-          ))}
+          {filteredExams.map((exam) => {
+            const entry = trackedMap?.[exam.id]
+            const stageLabel = entry ? TRACKER_STAGE_MAP[entry.stage]?.shortLabel || 'Tracked' : ''
+            return (
+              <ExamCard
+                key={exam.id}
+                exam={exam}
+                onOpenCutoffs={onOpenCutoffs}
+                isTracked={Boolean(entry)}
+                trackedStageLabel={stageLabel}
+                onToggleTrack={onToggleTrack}
+              />
+            )
+          })}
         </div>
       ) : (
         <div className="rounded-2xl border border-[#E5DFD3] bg-white px-6 py-14 text-center">

@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   ArrowUpRight,
+  BookmarkCheck,
+  BookmarkPlus,
   BookOpen,
   CalendarPlus,
   Check,
@@ -14,7 +16,7 @@ import {
   ShieldCheck,
   X,
 } from 'lucide-react'
-import { CATEGORY_STYLES } from '../utils/constants.js'
+import { CATEGORY_STYLES, TRACKER_STAGES } from '../utils/constants.js'
 import { formatDate, formatISOTimestamp, getExamStatus } from '../utils/examStatus.js'
 import {
   buildGoogleCalendarUrl,
@@ -28,6 +30,7 @@ const DATE_LABELS = [
   ['apply_end', 'Application Deadline'],
   ['admit_card_date', 'Admit Card Release'],
   ['prelims_date', 'Prelims / CBT Exam'],
+  ['exam_end_date', 'Exam Window Ends'],
   ['mains_date', 'Mains / Phase-II'],
   ['interview_date', 'Interview / Counselling'],
   ['age_cutoff_reference_date', 'Age Cutoff Reference'],
@@ -39,7 +42,13 @@ function formatScore(val, unit) {
   return Number.isInteger(val) ? String(val) : val.toFixed(2).replace(/\.?0+$/, '')
 }
 
-export default function CutoffDrawer({ exam, onClose }) {
+export default function CutoffDrawer({
+  exam,
+  onClose,
+  trackedEntry = null,
+  onToggleTrack,
+  onUpdateTracked,
+}) {
   const [hashCopied, setHashCopied] = useState(false)
 
   useEffect(() => {
@@ -211,56 +220,105 @@ export default function CutoffDrawer({ exam, onClose }) {
             <p className="text-sm leading-relaxed text-[#4B5563]">{exam.highlights}</p>
           )}
 
-          {/* Direct official resources + quick calendar export */}
-          <div className="flex flex-wrap gap-2">
-            <a
-              href={exam.official_portal_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg bg-[#1B3B6F] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#152E58] transition-colors"
-            >
-              <span>Official Portal</span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
-            <a
-              href={exam.official_notification_pdf_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3.5 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#1B3B6F]/50 transition-colors"
-            >
-              <FileText className="h-3.5 w-3.5 text-[#C85A17]" />
-              <span>Notification PDF</span>
-            </a>
-            <a
-              href={exam.syllabus_pdf_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3.5 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#1B3B6F]/50 transition-colors"
-            >
-              <BookOpen className="h-3.5 w-3.5 text-[#1B3B6F]" />
-              <span>Syllabus</span>
-            </a>
-            {examEvents.length > 0 && (
-              <button
-                type="button"
-                onClick={() => downloadICS(examEvents, `${exam.id}-dates.ics`)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#047857]/50 transition-colors"
-              >
-                <Download className="h-3.5 w-3.5 text-[#047857]" />
-                <span>.ics Schedule</span>
-              </button>
+          {/* Direct official resources + quick tracker & calendar export */}
+          <div className="space-y-2.5">
+            {onToggleTrack && (
+              <div className="flex flex-wrap items-center gap-2 rounded-xl border border-[#E5DFD3] bg-white px-3 py-2.5">
+                <button
+                  type="button"
+                  id="drawer-track-toggle-btn"
+                  onClick={() => onToggleTrack(exam.id)}
+                  aria-pressed={Boolean(trackedEntry)}
+                  className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                    trackedEntry
+                      ? 'border-[#047857]/30 bg-[#047857]/[0.08] text-[#065F46] hover:border-[#BE123C]/40 hover:bg-[#BE123C]/[0.08] hover:text-[#9F1239]'
+                      : 'border-[#1B3B6F] bg-[#1B3B6F] text-white hover:bg-[#152E58]'
+                  }`}
+                >
+                  {trackedEntry ? (
+                    <>
+                      <BookmarkCheck className="h-3.5 w-3.5" />
+                      <span>Remove from Tracker</span>
+                    </>
+                  ) : (
+                    <>
+                      <BookmarkPlus className="h-3.5 w-3.5" />
+                      <span>Add to My Tracker</span>
+                    </>
+                  )}
+                </button>
+                {trackedEntry && onUpdateTracked && (
+                  <div className="flex items-center gap-2 ml-auto">
+                    <label htmlFor="drawer-stage-select" className="text-[11px] font-semibold text-[#4B5563]">
+                      Stage:
+                    </label>
+                    <select
+                      id="drawer-stage-select"
+                      value={trackedEntry.stage}
+                      onChange={(e) => onUpdateTracked(exam.id, { stage: e.target.value })}
+                      className="rounded-lg border border-[#D6CFC0] bg-[#FAF8F4] px-2.5 py-1 text-xs font-semibold text-[#141C2B] focus:border-[#1B3B6F] focus:outline-none"
+                    >
+                      {TRACKER_STAGES.map((st) => (
+                        <option key={st.key} value={st.key}>
+                          {st.label}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                )}
+              </div>
             )}
-            {keyDeadlineEvent && (
+
+            <div className="flex flex-wrap gap-2">
               <a
-                href={buildGoogleCalendarUrl(keyDeadlineEvent)}
+                href={exam.official_portal_url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#1B3B6F]/50 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#1B3B6F] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#152E58] transition-colors"
               >
-                <CalendarPlus className="h-3.5 w-3.5 text-[#1B3B6F]" />
-                <span>Google Calendar</span>
+                <span>Official Portal</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
-            )}
+              <a
+                href={exam.official_notification_pdf_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3.5 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#1B3B6F]/50 transition-colors"
+              >
+                <FileText className="h-3.5 w-3.5 text-[#C85A17]" />
+                <span>Notification PDF</span>
+              </a>
+              <a
+                href={exam.syllabus_pdf_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3.5 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#1B3B6F]/50 transition-colors"
+              >
+                <BookOpen className="h-3.5 w-3.5 text-[#1B3B6F]" />
+                <span>Syllabus</span>
+              </a>
+              {examEvents.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => downloadICS(examEvents, `${exam.id}-dates.ics`)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#047857]/50 transition-colors"
+                >
+                  <Download className="h-3.5 w-3.5 text-[#047857]" />
+                  <span>.ics Schedule</span>
+                </button>
+              )}
+              {keyDeadlineEvent && (
+                <a
+                  href={buildGoogleCalendarUrl(keyDeadlineEvent)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#D6CFC0] bg-white px-3 py-2 text-xs font-semibold text-[#141C2B] hover:border-[#1B3B6F]/50 transition-colors"
+                >
+                  <CalendarPlus className="h-3.5 w-3.5 text-[#1B3B6F]" />
+                  <span>Google Calendar</span>
+                </a>
+              )}
+            </div>
           </div>
 
           {/* Multi-year category-wise cutoff table */}

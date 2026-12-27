@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import {
   AlertTriangle,
+  BookmarkCheck,
+  BookmarkPlus,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
@@ -14,6 +16,7 @@ import {
   INDIAN_STATES_UTS,
   QUALIFICATION_OPTIONS,
   STREAM_OPTIONS,
+  TRACKER_STAGE_MAP,
 } from '../utils/constants.js'
 import { evaluateEligibility } from '../utils/eligibility.js'
 import { formatDate } from '../utils/examStatus.js'
@@ -73,6 +76,20 @@ const SAMPLE_PROFILES = [
       isFinalYear: true,
     },
   },
+  {
+    label: 'Class 10 Pass (UR, Bihar)',
+    profile: {
+      dob: '2006-08-10',
+      category: 'UR',
+      isPwBD: false,
+      isExServicemen: false,
+      domicile: 'Bihar',
+      qualification: 'Class 10 / Matriculation',
+      stream: 'Arts',
+      percentage: '65',
+      isFinalYear: false,
+    },
+  },
 ]
 
 function RuleBadgeIcon({ status }) {
@@ -81,7 +98,14 @@ function RuleBadgeIcon({ status }) {
   return <XCircle className="h-3.5 w-3.5 shrink-0 text-[#BE123C]" />
 }
 
-function ResultCard({ item, onOpenCutoffs, variant }) {
+function ResultCard({
+  item,
+  onOpenCutoffs,
+  variant,
+  isTracked = false,
+  trackedStageLabel = '',
+  onToggleTrack,
+}) {
   const { exam, result } = item
   const catStyle = CATEGORY_STYLES[exam.category] || CATEGORY_STYLES['Higher Education']
   const badgeClasses =
@@ -101,7 +125,9 @@ function ResultCard({ item, onOpenCutoffs, variant }) {
   return (
     <article
       id={`elig-card-${exam.id}`}
-      className="rounded-xl border border-[#E5DFD3] bg-white p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(20,28,43,0.03)]"
+      className={`rounded-xl border bg-white p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(20,28,43,0.03)] ${
+        isTracked ? 'border-[#047857]/45 ring-1 ring-[#047857]/15' : 'border-[#E5DFD3]'
+      }`}
     >
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="min-w-0">
@@ -115,6 +141,12 @@ function ResultCard({ item, onOpenCutoffs, variant }) {
             <span className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-bold ${badgeClasses}`}>
               {badgeText}
             </span>
+            {isTracked && (
+              <span className="inline-flex items-center gap-1 rounded-full border border-[#047857]/25 bg-[#047857]/[0.08] px-2 py-0.5 text-[10px] font-semibold text-[#065F46]">
+                <BookmarkCheck className="h-3 w-3" />
+                <span>{trackedStageLabel || 'Tracked'}</span>
+              </span>
+            )}
           </div>
           <h3 className="text-base font-bold text-[#141C2B] leading-snug">{exam.name}</h3>
           <p className="text-xs text-[#4B5563] mt-0.5">{exam.conducting_body}</p>
@@ -161,24 +193,55 @@ function ResultCard({ item, onOpenCutoffs, variant }) {
         ))}
       </ul>
 
-      <div className="flex items-center justify-between pt-1">
+      <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
         <span className="font-mono text-[11px] text-[#4B5563] tabular-nums">
           Deadline: {formatDate(exam.important_dates?.apply_end)}
         </span>
-        <button
-          type="button"
-          onClick={() => onOpenCutoffs(exam)}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-[#1B3B6F]/25 bg-[#FAF8F4] px-3 py-1.5 text-xs font-semibold text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition-colors"
-        >
-          <SlidersHorizontal className="h-3.5 w-3.5" />
-          <span>Cutoffs &amp; Details</span>
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          {onToggleTrack && (
+            <button
+              type="button"
+              onClick={() => onToggleTrack(exam.id)}
+              aria-pressed={isTracked}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                isTracked
+                  ? 'border-[#047857]/30 bg-[#047857]/[0.08] text-[#065F46] hover:border-[#BE123C]/40 hover:bg-[#BE123C]/[0.08] hover:text-[#9F1239]'
+                  : 'border-[#1B3B6F]/30 bg-white text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white'
+              }`}
+            >
+              {isTracked ? (
+                <>
+                  <BookmarkCheck className="h-3.5 w-3.5" />
+                  <span>Remove from Tracker</span>
+                </>
+              ) : (
+                <>
+                  <BookmarkPlus className="h-3.5 w-3.5" />
+                  <span>Add to My Tracker</span>
+                </>
+              )}
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={() => onOpenCutoffs(exam)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#1B3B6F]/25 bg-[#FAF8F4] px-3 py-1.5 text-xs font-semibold text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition-colors"
+          >
+            <SlidersHorizontal className="h-3.5 w-3.5" />
+            <span>Cutoffs &amp; Details</span>
+          </button>
+        </div>
       </div>
     </article>
   )
 }
 
-export default function EligibilityPage({ exams, onOpenCutoffs }) {
+export default function EligibilityPage({
+  exams,
+  onOpenCutoffs,
+  trackedMap = {},
+  onToggleTrack,
+}) {
   const [profile, setProfile] = useState(DEFAULT_PROFILE)
   const [showNotEligible, setShowNotEligible] = useState(false)
 
@@ -432,14 +495,21 @@ export default function EligibilityPage({ exams, onOpenCutoffs }) {
               </div>
             ) : (
               <div className="space-y-3">
-                {results.eligible.map((item) => (
-                  <ResultCard
-                    key={item.exam.id}
-                    item={item}
-                    variant="eligible"
-                    onOpenCutoffs={onOpenCutoffs}
-                  />
-                ))}
+                {results.eligible.map((item) => {
+                  const entry = trackedMap?.[item.exam.id]
+                  const stageLabel = entry ? TRACKER_STAGE_MAP[entry.stage]?.shortLabel || 'Tracked' : ''
+                  return (
+                    <ResultCard
+                      key={item.exam.id}
+                      item={item}
+                      variant="eligible"
+                      onOpenCutoffs={onOpenCutoffs}
+                      isTracked={Boolean(entry)}
+                      trackedStageLabel={stageLabel}
+                      onToggleTrack={onToggleTrack}
+                    />
+                  )
+                })}
               </div>
             )}
           </section>
@@ -459,14 +529,21 @@ export default function EligibilityPage({ exams, onOpenCutoffs }) {
               </div>
             ) : (
               <div className="space-y-3">
-                {results.conditional.map((item) => (
-                  <ResultCard
-                    key={item.exam.id}
-                    item={item}
-                    variant="conditional"
-                    onOpenCutoffs={onOpenCutoffs}
-                  />
-                ))}
+                {results.conditional.map((item) => {
+                  const entry = trackedMap?.[item.exam.id]
+                  const stageLabel = entry ? TRACKER_STAGE_MAP[entry.stage]?.shortLabel || 'Tracked' : ''
+                  return (
+                    <ResultCard
+                      key={item.exam.id}
+                      item={item}
+                      variant="conditional"
+                      onOpenCutoffs={onOpenCutoffs}
+                      isTracked={Boolean(entry)}
+                      trackedStageLabel={stageLabel}
+                      onToggleTrack={onToggleTrack}
+                    />
+                  )
+                })}
               </div>
             )}
           </section>
@@ -499,14 +576,21 @@ export default function EligibilityPage({ exams, onOpenCutoffs }) {
 
               {showNotEligible && (
                 <div className="border-t border-[#E5DFD3] p-4 space-y-3">
-                  {results.notEligible.map((item) => (
-                    <ResultCard
-                      key={item.exam.id}
-                      item={item}
-                      variant="not_eligible"
-                      onOpenCutoffs={onOpenCutoffs}
-                    />
-                  ))}
+                  {results.notEligible.map((item) => {
+                    const entry = trackedMap?.[item.exam.id]
+                    const stageLabel = entry ? TRACKER_STAGE_MAP[entry.stage]?.shortLabel || 'Tracked' : ''
+                    return (
+                      <ResultCard
+                        key={item.exam.id}
+                        item={item}
+                        variant="not_eligible"
+                        onOpenCutoffs={onOpenCutoffs}
+                        isTracked={Boolean(entry)}
+                        trackedStageLabel={stageLabel}
+                        onToggleTrack={onToggleTrack}
+                      />
+                    )
+                  })}
                 </div>
               )}
             </section>
