@@ -93,7 +93,11 @@ export default function ExamCard({
   const ageLabel =
     elig.min_age === null && elig.max_age_ur === null
       ? 'No Age Limit'
-      : `${elig.min_age ?? '—'}–${elig.max_age_ur ?? 'No max'} yrs`
+      : elig.min_age === null
+        ? `Up to ${elig.max_age_ur} yrs`
+        : elig.max_age_ur === null
+          ? `${elig.min_age}+ yrs`
+          : `${elig.min_age}–${elig.max_age_ur} yrs`
 
   const applyWindow =
     dates.apply_start && dates.apply_end

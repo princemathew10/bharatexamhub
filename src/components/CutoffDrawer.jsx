@@ -457,7 +457,11 @@ export default function CutoffDrawer({
                   <span className="font-mono font-semibold text-[#141C2B] tabular-nums">
                     {elig.min_age === null && elig.max_age_ur === null
                       ? 'No age limit'
-                      : `${elig.min_age ?? '—'} to ${elig.max_age_ur ?? 'No max'} years`}
+                      : elig.min_age === null
+                        ? `Up to ${elig.max_age_ur} years`
+                        : elig.max_age_ur === null
+                          ? `${elig.min_age} years & above`
+                          : `${elig.min_age} to ${elig.max_age_ur} years`}
                   </span>
                 </div>
                 <div>

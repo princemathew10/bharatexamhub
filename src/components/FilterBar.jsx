@@ -160,7 +160,7 @@ export default function FilterBar({
       </div>
 
       {/* Category chips */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 subtle-scroll">
+      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar md:flex-wrap md:overflow-visible md:pb-0">
         <button
           type="button"
           id="category-chip-all"
