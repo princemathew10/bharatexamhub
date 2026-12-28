@@ -87,7 +87,7 @@ PORTAL_CONFIGS: dict[str, dict[str, Any]] = {
         "exam_id": "ibps-po",
         "label": "IBPS CRP Notifications",
         "url": "https://www.ibps.in/",
-        "keywords": ["crp", "probationary", "csa", "rrb", "notification"],
+        "keywords": ["po/mt", "probationary", "crp-po", "crp_po", "crp po"],
         "js_rendered": False,
     },
     "nta_jee": {
@@ -162,12 +162,12 @@ COACHING_TRIANGULATION_SOURCES: dict[str, list[dict[str, str]]] = {
 class ResilientFetcher:
     """HTTP fetcher with retry backoff, legacy govt SSL fallback, and Playwright fallback."""
 
-    def __init__(self, timeout: int = 20) -> None:
+    def __init__(self, timeout: tuple[int, int] | int = (10, 15)) -> None:
         self.timeout = timeout
         self.session = requests.Session()
         retry = Retry(
-            total=3,
-            backoff_factor=0.8,
+            total=2,
+            backoff_factor=0.5,
             status_forcelist=[429, 500, 502, 503, 504],
             allowed_methods=["GET", "HEAD"],
         )
@@ -193,8 +193,10 @@ class ResilientFetcher:
             "ssl_fallback_used": False,
             "error": None,
         }
+        playwright_tried = False
 
         if prefer_playwright:
+            playwright_tried = True
             pw_res = self._fetch_with_playwright(url)
             if pw_res["ok"]:
                 return pw_res
@@ -202,12 +204,14 @@ class ResilientFetcher:
 
         try:
             resp = self.session.get(url, headers=self._headers(0), timeout=self.timeout, verify=True)
-            if resp.status_code in (403, 429, 503):
+            if resp.status_code in (403, 429, 503) and not playwright_tried:
+                playwright_tried = True
                 pw_res = self._fetch_with_playwright(url)
                 if pw_res["ok"]:
                     return pw_res
             resp.raise_for_status()
-            if self._looks_like_js_shell(resp.text):
+            if self._looks_like_js_shell(resp.text) and not playwright_tried:
+                playwright_tried = True
                 pw_res = self._fetch_with_playwright(url)
                 if pw_res["ok"]:
                     return pw_res
@@ -232,9 +236,11 @@ class ResilientFetcher:
                 result["error"] = f"SSL fallback failed: {fallback_err}"
                 return result
         except Exception as exc:
-            pw_res = self._fetch_with_playwright(url)
-            if pw_res["ok"]:
-                return pw_res
+            if not playwright_tried:
+                playwright_tried = True
+                pw_res = self._fetch_with_playwright(url)
+                if pw_res["ok"]:
+                    return pw_res
             result["error"] = str(exc)
             return result
 

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       sources:
-        description: "Comma-separated source keys (blank = all: upsc,ssc,ibps,nta_jee,nta_cuet,gpsc)"
+        description: "Comma-separated source keys (blank = all: upsc,ssc,ibps,nta_jee,nta_cuet,nabard,mppsc)"
         required: false
         default: ""
       dry_run:
@@ -19,6 +19,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 jobs:
   sync-and-open-pr:
@@ -26,10 +27,10 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: "pip"
@@ -41,9 +42,11 @@ jobs:
           pip install -r scripts/requirements.txt
 
       - name: Install Playwright Chromium for JS-rendered govt portals (NTA / SSC)
-        run: playwright install chromium --with-deps
+        if: ${{ inputs.dry_run != true }}
+        run: playwright install chromium --only-shell
 
       - name: Run resilient exam sync pipeline
+        id: sync
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -54,14 +57,53 @@ jobs:
             ARGS="--sources ${{ inputs.sources }}"
           fi
           python scripts/sync_exams.py $ARGS
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          data = json.loads(Path("public/data/pending_updates.json").read_text(encoding="utf-8"))
+          updates = data.get("detected_updates") or []
+          val_errors = data.get("validation_errors") or []
+          has_updates = bool(updates or val_errors)
+
+          gh_output = os.environ.get("GITHUB_OUTPUT")
+          if gh_output:
+              with open(gh_output, "a", encoding="utf-8") as fh:
+                  fh.write(f"has_updates={'true' if has_updates else 'false'}\n")
+
+          gh_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if gh_summary:
+              sources = data.get("sources_checked") or []
+              lines = [
+                  "## Semi-Weekly Exam Sync Summary",
+                  "",
+                  f"- **Pipeline status:** `{data.get('pipeline_status', 'unknown')}`",
+                  f"- **Gemini enabled:** `{data.get('gemini_enabled', False)}`",
+                  f"- **Staged updates:** `{len(updates)}`",
+                  f"- **Validation rejections:** `{len(val_errors)}`",
+                  "",
+                  "| Source | Status | PDFs Found | Triangulation |",
+                  "| --- | --- | ---: | :---: |",
+              ]
+              for src in sources:
+                  tri = "Yes" if src.get("triangulation_used") else "No"
+                  lines.append(
+                      f"| `{src.get('source', '')}` | `{src.get('status', '')}` | {src.get('pdf_links_found', 0)} | {tri} |"
+                  )
+              with open(gh_summary, "a", encoding="utf-8") as fh:
+                  fh.write("\n".join(lines) + "\n")
+          PY
 
       - name: Validate schema of live & staged records
         run: python scripts/validate_data.py
 
       - name: Stage updates via Pull Request (Zero Bad Data on Live Site)
-        uses: peter-evans/create-pull-request@v7
+        if: ${{ inputs.dry_run != true && steps.sync.outputs.has_updates == 'true' }}
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          add-paths: public/data/pending_updates.json
           branch: bot/semi-weekly-exam-sync
           base: main
           delete-branch: true

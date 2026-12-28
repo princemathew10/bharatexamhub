@@ -65,6 +65,8 @@ bharatexamhub/
 └── tests/utils.test.mjs         # Node built-in unit tests (incl. tracker CRUD & alerts)
 ```
 
+> **Required GitHub Actions setup:** Enable **Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests"** so `semi-weekly-sync.yml` can open staging PRs on `bot/semi-weekly-exam-sync`. Optionally add a `GEMINI_API_KEY` repository secret to enable structured LLM extraction from downloaded official PDFs.
+
 ---
 
 ## Local Development
