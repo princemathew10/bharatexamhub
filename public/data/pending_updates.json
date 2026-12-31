@@ -1,9 +1,610 @@
 {
-  "last_run_iso": null,
-  "pipeline_status": "idle",
+  "detected_updates": [
+    {
+      "detected_dates_hint": [
+        "2026-04-13",
+        "2026-04-23",
+        "2026-04-24",
+        "2026-05-04",
+        "2026-05-14",
+        "2026-05-15",
+        "2026-05-21",
+        "2026-06-25",
+        "2026-09-02",
+        "2026-09-07",
+        "2026-09-08",
+        "2026-09-10"
+      ],
+      "exam_id": "ssc-cgl",
+      "needs_manual_ocr": false,
+      "proposed_record": {
+        "category": "SSC & Railways",
+        "conducting_body": "Staff Selection Commission",
+        "cycle_year": "2026",
+        "eligibility": {
+          "accepted_streams": null,
+          "age_relaxations": {
+            "ex_servicemen": 3,
+            "obc": 3,
+            "pwbd": 10,
+            "sc_st": 5
+          },
+          "allowed_degrees": [
+            "Graduate (Any Discipline)"
+          ],
+          "domicile_required": null,
+          "final_year_eligible": true,
+          "max_age_ur": 32,
+          "min_age": 18,
+          "min_percentage_reserved": null,
+          "min_percentage_ur": null,
+          "specific_stream_required": null,
+          "stream_conditional_note": "Most posts 18–27 or 20–30; JSO requires 60% Class 12 Maths or Statistics degree."
+        },
+        "exam_level": "National",
+        "exam_mode": "Computer-Based Test (Tier-I & Tier-II)",
+        "highlights": "2026 Tier-I held 30 Sep – 30 Oct 2026 for 10,731 Group B & C Central Govt posts.",
+        "historical_cutoffs": [
+          {
+            "category_cutoffs": {
+              "EWS": 143.44,
+              "OBC": 145.93,
+              "PwBD": 89.2,
+              "SC": 126.68,
+              "ST": 118.16,
+              "UR": 150.04
+            },
+            "cutoff_source_url": "https://ssc.gov.in/home/results",
+            "score_unit": "marks",
+            "stage": "Tier-I (List-3 All Other)",
+            "total_marks": 200,
+            "year": 2023
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 142.01,
+              "OBC": 146.26,
+              "PwBD": 86.5,
+              "SC": 126.86,
+              "ST": 111.98,
+              "UR": 153.18
+            },
+            "cutoff_source_url": "https://ssc.gov.in/home/results",
+            "score_unit": "marks",
+            "stage": "Tier-I (List-3 All Other)",
+            "total_marks": 200,
+            "year": 2024
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 141.15,
+              "OBC": 144.8,
+              "PwBD": 87.9,
+              "SC": 125.44,
+              "ST": 113.2,
+              "UR": 151.62
+            },
+            "cutoff_source_url": "https://ssc.gov.in/home/results",
+            "score_unit": "marks",
+            "stage": "Tier-I (List-3 All Other)",
+            "total_marks": 200,
+            "year": 2025
+          }
+        ],
+        "id": "ssc-cgl",
+        "important_dates": {
+          "admit_card_date": null,
+          "age_cutoff_reference_date": "2026-08-01",
+          "apply_end": "2026-06-25",
+          "apply_start": "2026-05-21",
+          "exam_end_date": "2026-10-30",
+          "interview_date": null,
+          "mains_date": null,
+          "notification_date": "2026-05-21",
+          "prelims_date": "2026-09-30"
+        },
+        "name": "SSC Combined Graduate Level Examination 2026",
+        "official_notification_pdf_url": "https://ssc.gov.in/",
+        "official_portal_url": "https://ssc.gov.in/",
+        "short_name": "SSC CGL",
+        "status_note": "2026 Registration closed 25 Jun 2026; Tier-I completed Oct 2026. Tier-II / 2027 notice awaited.",
+        "syllabus_pdf_url": "https://ssc.gov.in/for-candidates/syllabus",
+        "vacancies_approx": 10731,
+        "verification": {
+          "last_checked_iso": "2026-12-31T02:46:43Z",
+          "source_pdf_hash": null,
+          "sources_checked": [
+            {
+              "name": "Testbook SSC Calendar",
+              "url": "https://testbook.com/news/ssc-new-exam-calendar-2026-27-out/"
+            },
+            {
+              "name": "CareerPower SSC Calendar",
+              "url": "https://www.careerpower.in/ssc-calendar.html"
+            }
+          ],
+          "status": "Triangulated Coaching Sources"
+        }
+      },
+      "source": "ssc",
+      "structuring_mode": "coaching-triangulation"
+    },
+    {
+      "detected_dates_hint": [
+        "2022-08-10",
+        "2025-12-17",
+        "2026-04-01",
+        "2026-07-01",
+        "2026-07-21",
+        "2027-07-20"
+      ],
+      "exam_id": "ibps-po",
+      "extraction_engine": "pypdf",
+      "needs_manual_ocr": false,
+      "pdf_sha256": "9379acfcad5750585ead182b5b0660fde89b324a8a2fa79dce9a9a9e69f73ebe",
+      "pdf_title": "CRP-PO/MTs-XVI",
+      "pdf_url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+      "proposed_record": {
+        "category": "Banking & Insurance",
+        "conducting_body": "Institute of Banking Personnel Selection",
+        "cycle_year": "2026-27",
+        "eligibility": {
+          "accepted_streams": null,
+          "age_relaxations": {
+            "ex_servicemen": 5,
+            "obc": 3,
+            "pwbd": 10,
+            "sc_st": 5
+          },
+          "allowed_degrees": [
+            "Graduate (Any Discipline)"
+          ],
+          "domicile_required": null,
+          "final_year_eligible": false,
+          "max_age_ur": 30,
+          "min_age": 20,
+          "min_percentage_reserved": null,
+          "min_percentage_ur": null,
+          "specific_stream_required": null,
+          "stream_conditional_note": null
+        },
+        "exam_level": "National",
+        "exam_mode": "Online CBT (Prelims + Mains + Interview)",
+        "highlights": "2026 cycle in Interview stage! Total vacancies increased to 8,302 across 11 PSBs.",
+        "historical_cutoffs": [
+          {
+            "category_cutoffs": {
+              "EWS": 54.25,
+              "OBC": 54.25,
+              "PwBD": 28.75,
+              "SC": 49.5,
+              "ST": 43.0,
+              "UR": 54.25
+            },
+            "cutoff_source_url": "https://www.ibps.in/",
+            "score_unit": "marks",
+            "stage": "Prelims Overall",
+            "total_marks": 100,
+            "year": 2023
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 48.5,
+              "OBC": 48.5,
+              "PwBD": 24.5,
+              "SC": 43.75,
+              "ST": 37.5,
+              "UR": 48.5
+            },
+            "cutoff_source_url": "https://www.ibps.in/",
+            "score_unit": "marks",
+            "stage": "Prelims Overall",
+            "total_marks": 100,
+            "year": 2024
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 50.5,
+              "OBC": 51.25,
+              "PwBD": 26.25,
+              "SC": 46.25,
+              "ST": 40.0,
+              "UR": 51.75
+            },
+            "cutoff_source_url": "https://www.ibps.in/",
+            "score_unit": "marks",
+            "stage": "Prelims Overall",
+            "total_marks": 100,
+            "year": 2025
+          }
+        ],
+        "id": "ibps-po",
+        "important_dates": {
+          "admit_card_date": null,
+          "age_cutoff_reference_date": "2026-07-01",
+          "apply_end": null,
+          "apply_start": null,
+          "exam_end_date": "2026-08-23",
+          "interview_date": null,
+          "mains_date": "2026-10-04",
+          "notification_date": null,
+          "prelims_date": "2026-08-22"
+        },
+        "name": "IBPS PO / MT (CRP PO/MT-XVI) 2026-27",
+        "official_notification_pdf_url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+        "official_portal_url": "https://www.ibps.in/",
+        "short_name": "IBPS PO",
+        "status_note": "Prelims 22–23 Aug & Mains 04 Oct 2026 completed. Interviews ongoing; 2027 calendar awaited.",
+        "syllabus_pdf_url": "https://www.ibps.in/",
+        "vacancies_approx": 8302,
+        "verification": {
+          "last_checked_iso": "2026-12-31T02:46:48Z",
+          "source_pdf_hash": "9379acfcad5750585ead182b5b0660fde89b324a8a2fa79dce9a9a9e69f73ebe",
+          "sources_checked": [
+            {
+              "name": "IBPS CRP Notifications",
+              "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
+            }
+          ],
+          "status": "Verified Official"
+        }
+      },
+      "source": "ibps",
+      "structuring_mode": "regex-metadata"
+    },
+    {
+      "detected_dates_hint": [
+        "2022-08-10",
+        "2026-12-21",
+        "2027-01-11",
+        "2027-03-02"
+      ],
+      "exam_id": "cuet-pg",
+      "extraction_engine": "pypdf",
+      "needs_manual_ocr": false,
+      "pdf_sha256": "86467b87f055c170acb43b34be7d7a7582ba4e87b226c9a80cec7d530b2f5955",
+      "pdf_title": "PDF CUET (PG) 2027 Frequently Asked Questions(FAQs) PDF · 209 KB (opens in a new window)",
+      "pdf_url": "https://nta.gov.in/uploads/CUET_PG_2027_FA_Qs_0841dd1b37.pdf",
+      "proposed_record": {
+        "category": "Higher Education",
+        "conducting_body": "National Testing Agency (NTA)",
+        "cycle_year": "2027",
+        "eligibility": {
+          "accepted_streams": null,
+          "age_relaxations": {
+            "ex_servicemen": 0,
+            "obc": 0,
+            "pwbd": 0,
+            "sc_st": 0
+          },
+          "allowed_degrees": [
+            "Graduate (Any Discipline)",
+            "Postgraduate (Master's)"
+          ],
+          "domicile_required": null,
+          "final_year_eligible": true,
+          "max_age_ur": null,
+          "min_age": null,
+          "min_percentage_reserved": null,
+          "min_percentage_ur": null,
+          "specific_stream_required": null,
+          "stream_conditional_note": "No age limit; participating universities enforce individual subject-level minimum percentages."
+        },
+        "exam_level": "National",
+        "exam_mode": "Computer-Based Test (CBT)",
+        "highlights": "OPEN NOW! Single PG entrance for DU, JNU, BHU, JMI, TISS, and participating Central Universities.",
+        "historical_cutoffs": [
+          {
+            "category_cutoffs": {
+              "EWS": 222,
+              "OBC": 216,
+              "PwBD": 154,
+              "SC": 192,
+              "ST": 175,
+              "UR": 238
+            },
+            "cutoff_source_url": "https://nta.gov.in/exams/cuet-pg",
+            "score_unit": "marks",
+            "stage": "DU / JNU Top PG (Ref.)",
+            "total_marks": 300,
+            "year": 2024
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 225,
+              "OBC": 220,
+              "PwBD": 158,
+              "SC": 196,
+              "ST": 180,
+              "UR": 242
+            },
+            "cutoff_source_url": "https://nta.gov.in/exams/cuet-pg",
+            "score_unit": "marks",
+            "stage": "DU / JNU Top PG (Ref.)",
+            "total_marks": 300,
+            "year": 2025
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 228,
+              "OBC": 223,
+              "PwBD": 161,
+              "SC": 199,
+              "ST": 182,
+              "UR": 245
+            },
+            "cutoff_source_url": "https://nta.gov.in/exams/cuet-pg",
+            "score_unit": "marks",
+            "stage": "DU / JNU Top PG (Ref.)",
+            "total_marks": 300,
+            "year": 2026
+          }
+        ],
+        "id": "cuet-pg",
+        "important_dates": {
+          "admit_card_date": null,
+          "age_cutoff_reference_date": null,
+          "apply_end": "2027-01-11",
+          "apply_start": "2026-12-21",
+          "exam_end_date": "2027-03-31",
+          "interview_date": null,
+          "mains_date": null,
+          "notification_date": "2026-12-21",
+          "prelims_date": "2027-03-02"
+        },
+        "name": "CUET PG 2027 (Common University Entrance Test — PG)",
+        "official_notification_pdf_url": "https://nta.gov.in/uploads/CUET_PG_2027_FA_Qs_0841dd1b37.pdf",
+        "official_portal_url": "https://nta.gov.in/exams/cuet-pg",
+        "short_name": "CUET PG",
+        "status_note": "Online registration open 21 Dec 2026 – 11 Jan 2027 (up to 11:50 PM). Exam window 02–31 Mar 2027 (17 days).",
+        "syllabus_pdf_url": "https://exams.nta.ac.in/CUET-PG/",
+        "vacancies_approx": null,
+        "verification": {
+          "last_checked_iso": "2026-12-31T02:47:06Z",
+          "source_pdf_hash": "86467b87f055c170acb43b34be7d7a7582ba4e87b226c9a80cec7d530b2f5955",
+          "sources_checked": [
+            {
+              "name": "NTA CUET PG Notices",
+              "url": "https://nta.gov.in/uploads/CUET_PG_2027_FA_Qs_0841dd1b37.pdf"
+            }
+          ],
+          "status": "Verified Official"
+        }
+      },
+      "source": "nta_cuet",
+      "structuring_mode": "regex-metadata"
+    },
+    {
+      "detected_dates_hint": [
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-08",
+        "2027-02-07"
+      ],
+      "exam_id": "mppsc-sse",
+      "needs_manual_ocr": false,
+      "proposed_record": {
+        "category": "State PSC",
+        "conducting_body": "Madhya Pradesh Public Service Commission",
+        "cycle_year": "2027",
+        "eligibility": {
+          "accepted_streams": null,
+          "age_relaxations": {
+            "ex_servicemen": 5,
+            "obc": 5,
+            "pwbd": 5,
+            "sc_st": 5
+          },
+          "allowed_degrees": [
+            "Graduate (Any Discipline)"
+          ],
+          "domicile_required": "Madhya Pradesh",
+          "final_year_eligible": true,
+          "max_age_ur": 40,
+          "min_age": 21,
+          "min_percentage_reserved": null,
+          "min_percentage_ur": null,
+          "specific_stream_required": null,
+          "stream_conditional_note": "Uniformed posts cap UR age at 33 yrs. Out-of-state applicants compete under UR with no age relaxation."
+        },
+        "exam_level": "State",
+        "exam_mode": "Offline OMR (Prelims) & Descriptive (Mains + Interview)",
+        "highlights": "OPEN NOW! 361 vacancies (incl. Deputy Collector, DSP, Naib Tehsildar) notified 24 Dec 2026.",
+        "historical_cutoffs": [
+          {
+            "category_cutoffs": {
+              "EWS": 158,
+              "OBC": 158,
+              "PwBD": 124,
+              "SC": 150,
+              "ST": 140,
+              "UR": 162
+            },
+            "cutoff_source_url": "https://mppsc.mp.gov.in/",
+            "score_unit": "marks",
+            "stage": "Prelims GS-I (Open UR)",
+            "total_marks": 200,
+            "year": 2023
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 154,
+              "OBC": 154,
+              "PwBD": 120,
+              "SC": 146,
+              "ST": 136,
+              "UR": 158
+            },
+            "cutoff_source_url": "https://mppsc.mp.gov.in/",
+            "score_unit": "marks",
+            "stage": "Prelims GS-I (Open UR)",
+            "total_marks": 200,
+            "year": 2024
+          },
+          {
+            "category_cutoffs": {
+              "EWS": 155,
+              "OBC": 156,
+              "PwBD": 122,
+              "SC": 148,
+              "ST": 138,
+              "UR": 160
+            },
+            "cutoff_source_url": "https://mppsc.mp.gov.in/",
+            "score_unit": "marks",
+            "stage": "Prelims GS-I (Open UR)",
+            "total_marks": 200,
+            "year": 2025
+          }
+        ],
+        "id": "mppsc-sse",
+        "important_dates": {
+          "admit_card_date": "2027-01-28",
+          "age_cutoff_reference_date": "2027-01-01",
+          "apply_end": "2027-01-08",
+          "apply_start": "2026-12-26",
+          "exam_end_date": null,
+          "interview_date": null,
+          "mains_date": "2027-05-10",
+          "notification_date": "2026-12-24",
+          "prelims_date": "2027-02-07"
+        },
+        "name": "MPPSC State Service Examination 2027 (Madhya Pradesh)",
+        "official_notification_pdf_url": "https://mppsc.mp.gov.in/",
+        "official_portal_url": "https://mppsc.mp.gov.in/",
+        "short_name": "MPPSC SSE",
+        "status_note": "Applications open 26 Dec 2026 – 08 Jan 2027 (late fee window to 12 Jan). Admit card 28 Jan, Prelims 07 Feb 2027.",
+        "syllabus_pdf_url": "https://mppsc.mp.gov.in/",
+        "vacancies_approx": 361,
+        "verification": {
+          "last_checked_iso": "2026-12-31T02:49:16Z",
+          "source_pdf_hash": null,
+          "sources_checked": [
+            {
+              "name": "Drishti IAS MPPSC",
+              "url": "https://www.drishtiias.com/blog/mppsc-state-service-exam-2027-notification"
+            },
+            {
+              "name": "PSCNotes MPPSC",
+              "url": "https://pscnotes.com/madhya-pradesh/notice/mppsc-state-service-examination-notification-2027-52362"
+            }
+          ],
+          "status": "Triangulated Coaching Sources"
+        }
+      },
+      "source": "mppsc",
+      "structuring_mode": "coaching-triangulation"
+    }
+  ],
   "gemini_enabled": false,
-  "sources_checked": [],
-  "detected_updates": [],
-  "validation_errors": [],
-  "notes": "No staged scraper updates pending review. GitHub Actions runs scripts/sync_exams.py every Monday and Thursday at 02:00 UTC."
+  "last_run_iso": "2026-12-31T02:49:16Z",
+  "notes": "Review detected_updates diff carefully. Merge PR to trigger live GitHub Pages deployment.",
+  "pipeline_status": "updates_staged",
+  "sources_checked": [
+    {
+      "error": null,
+      "label": "UPSC Active Examinations",
+      "method": "requests",
+      "pdf_links_found": 0,
+      "source": "upsc",
+      "ssl_fallback_used": false,
+      "status": "ok",
+      "triangulated_dates": [],
+      "triangulation_used": false,
+      "url": "https://www.upsc.gov.in/examination-calendar/"
+    },
+    {
+      "error": "HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7f83de13d400>, 'Connection to ssc.gov.in timed out. (connect timeout=10)'))",
+      "label": "SSC Notice Board (CGL / CHSL / MTS)",
+      "method": "requests",
+      "pdf_links_found": 0,
+      "source": "ssc",
+      "ssl_fallback_used": false,
+      "status": "official_unreachable",
+      "triangulated_dates": [
+        "2026-04-13",
+        "2026-04-23",
+        "2026-04-24",
+        "2026-05-04",
+        "2026-05-14",
+        "2026-05-15",
+        "2026-05-21",
+        "2026-06-25",
+        "2026-09-02",
+        "2026-09-07",
+        "2026-09-08",
+        "2026-09-10"
+      ],
+      "triangulation_used": true,
+      "url": "https://ssc.gov.in/"
+    },
+    {
+      "error": null,
+      "label": "IBPS CRP Notifications",
+      "method": "requests",
+      "pdf_links_found": 1,
+      "source": "ibps",
+      "ssl_fallback_used": false,
+      "status": "ok",
+      "triangulated_dates": [],
+      "triangulation_used": false,
+      "url": "https://www.ibps.in/"
+    },
+    {
+      "error": null,
+      "label": "NTA JEE Main Public Notices",
+      "method": "playwright",
+      "pdf_links_found": 0,
+      "source": "nta_jee",
+      "ssl_fallback_used": false,
+      "status": "ok",
+      "triangulated_dates": [],
+      "triangulation_used": false,
+      "url": "https://jeemain.nta.nic.in/"
+    },
+    {
+      "error": null,
+      "label": "NTA CUET PG Notices",
+      "method": "playwright",
+      "pdf_links_found": 5,
+      "source": "nta_cuet",
+      "ssl_fallback_used": false,
+      "status": "ok",
+      "triangulated_dates": [],
+      "triangulation_used": false,
+      "url": "https://nta.gov.in/exams/cuet-pg"
+    },
+    {
+      "error": "HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f83dc458dd0>, 'Connection to www.nabard.org timed out. (connect timeout=10)'))",
+      "label": "NABARD Career Notices",
+      "method": "requests",
+      "pdf_links_found": 0,
+      "source": "nabard",
+      "ssl_fallback_used": false,
+      "status": "official_unreachable",
+      "triangulated_dates": [],
+      "triangulation_used": true,
+      "url": "https://www.nabard.org/careers-notices1.aspx"
+    },
+    {
+      "error": "HTTPSConnectionPool(host='mppsc.mp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mppsc.mp.gov.in', port=443) at 0x7f83dc249310>, 'Connection to mppsc.mp.gov.in timed out. (connect timeout=10)'))",
+      "label": "MPPSC Advertisements",
+      "method": "requests",
+      "pdf_links_found": 0,
+      "source": "mppsc",
+      "ssl_fallback_used": false,
+      "status": "official_unreachable",
+      "triangulated_dates": [
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-08",
+        "2027-02-07"
+      ],
+      "triangulation_used": true,
+      "url": "https://mppsc.mp.gov.in/"
+    }
+  ],
+  "validation_errors": []
 }
